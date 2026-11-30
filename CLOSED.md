@@ -1,13 +1,19 @@
 # GitHub tracker for ajoshua2004: closed
-![Merged](https://img.shields.io/badge/Merged-33-purple) ![Reviewed](https://img.shields.io/badge/Reviewed-52-orange) ![Closed issues](https://img.shields.io/badge/Closed_issues-11-blue)
+![Merged](https://img.shields.io/badge/Merged-33-purple) ![Reviewed](https://img.shields.io/badge/Reviewed-53-orange) ![Closed issues](https://img.shields.io/badge/Closed_issues-11-blue)
 
 <br/>
 
-PRs and issues I've opened or reviewed across `podman-container-tools`, `containers`. Updated hourly on weekdays by GitHub Actions. Last updated **Nov 30, 2026 9:56 AM** (Eastern).
+PRs and issues I've opened or reviewed across `podman-container-tools`, `containers`. Updated hourly on weekdays by GitHub Actions. Last updated **Nov 30, 2026 1:08 PM** (Eastern).
 
 [← Open](README.md) · **Closed**
 
 ## November 2026
+
+### Nov 26 – Dec 2 (this week)
+
+| Type | Title | Repo | Status | My last response | Last response |
+|---|---|---|---|---|---|
+| Reviewing Pull Request | [compat: support platform in image inspect](https://github.com/podman-container-tools/podman/pull/30335) by chala2001 | `podman#30335` | Merged | Nov 30, 2026 12:34 PM | Nov 30, 2026 12:34 PM by ajoshua2004 |
 
 ### Nov 19 – Nov 25
 
