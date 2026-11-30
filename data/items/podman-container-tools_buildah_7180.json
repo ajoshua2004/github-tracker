@@ -6,9 +6,11 @@
     "title": "imagebuildah: make context overlay best-effort",
     "url": "https://github.com/podman-container-tools/buildah/pull/7180",
     "author": "sairex53",
-    "labels": [],
+    "labels": [
+        "stale-pr"
+    ],
     "created_at": "2026-10-20T20:50:51Z",
-    "updated_at": "2026-10-29T09:42:18Z",
+    "updated_at": "2026-11-29T01:37:29Z",
     "closed_at": null,
     "state": "open",
     "draft": false,
