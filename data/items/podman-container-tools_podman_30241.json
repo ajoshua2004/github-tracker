@@ -10,7 +10,7 @@
         "kind/api-change"
     ],
     "created_at": "2026-11-12T11:46:25Z",
-    "updated_at": "2026-11-18T17:19:38Z",
+    "updated_at": "2026-12-01T18:43:16Z",
     "closed_at": null,
     "state": "open",
     "draft": false,
@@ -20,8 +20,8 @@
     "my_latest_review": "CHANGES_REQUESTED",
     "my_last_response": "2026-11-12T17:34:47Z",
     "last_response": {
-        "at": "2026-11-18T17:19:38Z",
-        "by": "jain-aadi"
+        "at": "2026-12-01T18:43:16Z",
+        "by": "Luap99"
     },
     "reviews": {
         "ajoshua2004": "CHANGES_REQUESTED",
