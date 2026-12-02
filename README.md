@@ -3,7 +3,7 @@
 
 <br/>
 
-PRs and issues I've opened or reviewed across `podman-container-tools`, `containers`. Updated hourly on weekdays by GitHub Actions. Last updated **Dec 2, 2026 5:57 AM** (Eastern).
+PRs and issues I've opened or reviewed across `podman-container-tools`, `containers`. Updated hourly on weekdays by GitHub Actions. Last updated **Dec 2, 2026 9:53 AM** (Eastern).
 
 **Open** · [Closed →](CLOSED.md)
 
@@ -25,6 +25,7 @@ PRs and issues I've opened or reviewed across `podman-container-tools`, `contain
 
 | PR | Repo | Status | My last response | Last response |
 |---|---|---|---|---|
+| [Don't leak sysctl.d drop-ins for internal networks](https://github.com/containers/netavark/pull/1498) by hcebke | `netavark#1498` | Commented | Oct 7, 2026 2:30 PM | Dec 2, 2026 8:29 AM by fpob |
 | [Preserve healthchecks in OCI images](https://github.com/podman-container-tools/buildah/pull/7220) by relativehysteria | `buildah#7220` | Commented | Nov 25, 2026 9:10 AM | Dec 1, 2026 7:11 PM by relativehysteria |
 | [Compat API v1.50: DELETE /images platforms support, Fixes: #30163](https://github.com/podman-container-tools/podman/pull/30241) by jain-aadi | `podman#30241` | Changes Requested | Nov 12, 2026 12:34 PM | Dec 1, 2026 1:43 PM by Luap99 |
 | [kube generate: write Job backoffLimit from restart retries](https://github.com/podman-container-tools/podman/pull/30404) by andrewdunndev | `podman#30404` | Approved | Nov 30, 2026 5:06 PM | Dec 1, 2026 6:28 AM by Honny1 |
@@ -37,7 +38,6 @@ PRs and issues I've opened or reviewed across `podman-container-tools`, `contain
 | [Refactor: moving logic from internal to pkg/output](https://github.com/podman-container-tools/buildah/pull/7217) by hihry | `buildah#7217` | Changes Requested | Nov 23, 2026 1:10 PM | Nov 23, 2026 1:10 PM by ajoshua2004 |
 | [Docs/clarify windows config paths](https://github.com/podman-container-tools/container-libs/pull/1041) by sahithicinchalapu | `container-libs#1041` | Commented | Sep 17, 2026 3:42 PM | Nov 3, 2026 8:33 AM by Honny1 |
 | [fix: allow broadcast and multicast traffic to reach container via por…](https://github.com/containers/netavark/pull/1494) by Rickydama3 | `netavark#1494` | Changes Requested | Oct 7, 2026 2:55 PM | Oct 7, 2026 2:55 PM by ajoshua2004 |
-| [Don't leak sysctl.d drop-ins for internal networks](https://github.com/containers/netavark/pull/1498) by hcebke | `netavark#1498` | Commented | Oct 7, 2026 2:30 PM | Oct 7, 2026 2:30 PM by ajoshua2004 |
 
 ## Issue (1)
 
