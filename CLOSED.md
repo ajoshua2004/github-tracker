@@ -1,9 +1,9 @@
 # GitHub tracker for ajoshua2004: closed
-![Merged](https://img.shields.io/badge/Merged-33-purple) ![Reviewed](https://img.shields.io/badge/Reviewed-55-orange) ![Closed issues](https://img.shields.io/badge/Closed_issues-11-blue)
+![Merged](https://img.shields.io/badge/Merged-33-purple) ![Reviewed](https://img.shields.io/badge/Reviewed-56-orange) ![Closed issues](https://img.shields.io/badge/Closed_issues-11-blue)
 
 <br/>
 
-PRs and issues I've opened or reviewed across `podman-container-tools`, `containers`. Updated hourly on weekdays by GitHub Actions. Last updated **Dec 1, 2026 2:18 PM** (Eastern).
+PRs and issues I've opened or reviewed across `podman-container-tools`, `containers`. Updated hourly on weekdays by GitHub Actions. Last updated **Dec 2, 2026 5:57 AM** (Eastern).
 
 [← Open](README.md) · **Closed**
 
@@ -13,6 +13,7 @@ PRs and issues I've opened or reviewed across `podman-container-tools`, `contain
 
 | Type | Title | Repo | Status | My last response | Last response |
 |---|---|---|---|---|---|
+| Reviewing Pull Request | [fix `system connection add` running inside rootless user namespace](https://github.com/podman-container-tools/podman/pull/30142) by nadav78 | `podman#30142` | Merged | Nov 30, 2026 12:56 PM | Dec 2, 2026 5:21 AM by Honny1 |
 | Reviewing Pull Request | [compat: negotiate events stream format from Accept](https://github.com/podman-container-tools/podman/pull/30329) by cvas22 | `podman#30329` | Merged | Nov 30, 2026 12:45 PM | Nov 30, 2026 12:45 PM by ajoshua2004 |
 | Reviewing Pull Request | [compat: support platform in image inspect](https://github.com/podman-container-tools/podman/pull/30335) by chala2001 | `podman#30335` | Merged | Nov 30, 2026 12:34 PM | Nov 30, 2026 12:34 PM by ajoshua2004 |
 

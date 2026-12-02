@@ -6,9 +6,11 @@
     "title": "Prevent unwanted registry prompts in multi-stage builds",
     "url": "https://github.com/podman-container-tools/podman/pull/29704",
     "author": "hihry",
-    "labels": [],
+    "labels": [
+        "locked - please file new issue/PR"
+    ],
     "created_at": "2026-09-02T16:54:53Z",
-    "updated_at": "2026-09-02T22:13:04Z",
+    "updated_at": "2026-12-02T01:34:29Z",
     "closed_at": "2026-09-02T22:09:31Z",
     "state": "closed",
     "draft": false,
