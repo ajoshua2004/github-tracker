@@ -1,0 +1,29 @@
+{
+    "type": "pull_request",
+    "organization": "podman-container-tools",
+    "repository": "podman",
+    "number": 30420,
+    "title": "kube play: preserve PVC ownership on first mount",
+    "url": "https://github.com/podman-container-tools/podman/pull/30420",
+    "author": "LUX-ETVERITAS",
+    "labels": [],
+    "created_at": "2026-12-03T09:10:17Z",
+    "updated_at": "2026-12-03T16:35:21Z",
+    "closed_at": null,
+    "state": "open",
+    "draft": false,
+    "roles": [
+        "reviewer"
+    ],
+    "my_latest_review": "CHANGES_REQUESTED",
+    "my_last_response": "2026-12-03T16:35:21Z",
+    "last_response": {
+        "at": "2026-12-03T16:35:21Z",
+        "by": "ajoshua2004"
+    },
+    "reviews": {
+        "ajoshua2004": "CHANGES_REQUESTED"
+    },
+    "requested_reviewers": [],
+    "merged_at": null
+}
