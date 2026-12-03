@@ -1,9 +1,9 @@
 # GitHub tracker for ajoshua2004
-![My PRs](https://img.shields.io/badge/My_PRs-3-brightgreen) ![Drafts](https://img.shields.io/badge/Drafts-1-lightgrey) ![Reviewing](https://img.shields.io/badge/Reviewing-13-orange) ![Open issues](https://img.shields.io/badge/Open_issues-1-blue)
+![My PRs](https://img.shields.io/badge/My_PRs-3-brightgreen) ![Drafts](https://img.shields.io/badge/Drafts-1-lightgrey) ![Reviewing](https://img.shields.io/badge/Reviewing-12-orange) ![Open issues](https://img.shields.io/badge/Open_issues-1-blue)
 
 <br/>
 
-PRs and issues I've opened or reviewed across `podman-container-tools`, `containers`. Updated hourly on weekdays by GitHub Actions. Last updated **Dec 2, 2026 9:53 AM** (Eastern).
+PRs and issues I've opened or reviewed across `podman-container-tools`, `containers`. Updated hourly on weekdays by GitHub Actions. Last updated **Dec 3, 2026 10:07 AM** (Eastern).
 
 **Open** · [Closed →](CLOSED.md)
 
@@ -11,7 +11,7 @@ PRs and issues I've opened or reviewed across `podman-container-tools`, `contain
 
 | PR | Repo | Status | My last response | Last response |
 |---|---|---|---|---|
-| [compat: add POST /build/prune](https://github.com/podman-container-tools/podman/pull/30372) | `podman#30372` | Honny1: Approved, mheon: Commented | Nov 30, 2026 4:17 PM | Dec 2, 2026 5:02 AM by Honny1 |
+| [compat: add POST /build/prune](https://github.com/podman-container-tools/podman/pull/30372) | `podman#30372` | Honny1: Approved, mheon: Commented | Dec 2, 2026 3:11 PM | Dec 2, 2026 3:11 PM by ajoshua2004 |
 | [Add test dependencies targets and TESTING.md](https://github.com/podman-container-tools/container-libs/pull/1188) | `container-libs#1188` | mtrmac: Commented, Honny1: Commented, mheon: Commented | Nov 12, 2026 1:32 PM | Nov 12, 2026 3:25 PM by mtrmac |
 | [Add AnnotationsOr field to hooks schema for OR-matching](https://github.com/podman-container-tools/container-libs/pull/1112) | `container-libs#1112` | No reviews yet | Nov 3, 2026 9:11 AM | Nov 6, 2026 12:56 PM by mtrmac |
 
@@ -21,12 +21,11 @@ PRs and issues I've opened or reviewed across `podman-container-tools`, `contain
 |---|---|---|---|---|
 | [internal/rpc/control: add DiskUsage and Prune](https://github.com/podman-container-tools/buildah/pull/7216) | `buildah#7216` | Draft | Nov 17, 2026 11:17 AM | Nov 17, 2026 11:17 AM by ajoshua2004 |
 
-## Reviewing Pull Request (13)
+## Reviewing Pull Request (12)
 
 | PR | Repo | Status | My last response | Last response |
 |---|---|---|---|---|
-| [Don't leak sysctl.d drop-ins for internal networks](https://github.com/containers/netavark/pull/1498) by hcebke | `netavark#1498` | Commented | Oct 7, 2026 2:30 PM | Dec 2, 2026 8:29 AM by fpob |
-| [Preserve healthchecks in OCI images](https://github.com/podman-container-tools/buildah/pull/7220) by relativehysteria | `buildah#7220` | Commented | Nov 25, 2026 9:10 AM | Dec 1, 2026 7:11 PM by relativehysteria |
+| [Preserve healthchecks in OCI images](https://github.com/podman-container-tools/buildah/pull/7220) by relativehysteria | `buildah#7220` | Commented | Nov 25, 2026 9:10 AM | Dec 3, 2026 8:52 AM by nalind |
 | [Compat API v1.50: DELETE /images platforms support, Fixes: #30163](https://github.com/podman-container-tools/podman/pull/30241) by jain-aadi | `podman#30241` | Changes Requested | Nov 12, 2026 12:34 PM | Dec 1, 2026 1:43 PM by Luap99 |
 | [kube generate: write Job backoffLimit from restart retries](https://github.com/podman-container-tools/podman/pull/30404) by andrewdunndev | `podman#30404` | Approved | Nov 30, 2026 5:06 PM | Dec 1, 2026 6:28 AM by Honny1 |
 | [copier: keep the second on an unspecified mtime](https://github.com/podman-container-tools/buildah/pull/7260) by kaygaaf | `buildah#7260` | Changes Requested | Nov 30, 2026 1:07 PM | Nov 30, 2026 1:07 PM by ajoshua2004 |

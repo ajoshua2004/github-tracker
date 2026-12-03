@@ -10,7 +10,7 @@
         "kind/api-change"
     ],
     "created_at": "2026-11-23T12:30:09Z",
-    "updated_at": "2026-12-01T18:20:00Z",
+    "updated_at": "2026-12-03T10:02:25Z",
     "closed_at": "2026-12-01T18:20:00Z",
     "state": "merged",
     "draft": false,
@@ -20,8 +20,8 @@
     "my_latest_review": "APPROVED",
     "my_last_response": "2026-11-24T18:09:51Z",
     "last_response": {
-        "at": "2026-12-01T18:19:50Z",
-        "by": "mheon"
+        "at": "2026-12-03T10:02:16Z",
+        "by": "boaz2026"
     },
     "reviews": {
         "ajoshua2004": "APPROVED",

@@ -1,15 +1,15 @@
 # GitHub tracker for ajoshua2004: closed
-![Merged](https://img.shields.io/badge/Merged-33-purple) ![Reviewed](https://img.shields.io/badge/Reviewed-56-orange) ![Closed issues](https://img.shields.io/badge/Closed_issues-11-blue)
+![Merged](https://img.shields.io/badge/Merged-33-purple) ![Reviewed](https://img.shields.io/badge/Reviewed-57-orange) ![Closed issues](https://img.shields.io/badge/Closed_issues-11-blue)
 
 <br/>
 
-PRs and issues I've opened or reviewed across `podman-container-tools`, `containers`. Updated hourly on weekdays by GitHub Actions. Last updated **Dec 2, 2026 9:53 AM** (Eastern).
+PRs and issues I've opened or reviewed across `podman-container-tools`, `containers`. Updated hourly on weekdays by GitHub Actions. Last updated **Dec 3, 2026 10:07 AM** (Eastern).
 
 [← Open](README.md) · **Closed**
 
 ## November 2026
 
-### Nov 26 – Dec 2 (this week)
+### Nov 26 – Dec 2
 
 | Type | Title | Repo | Status | My last response | Last response |
 |---|---|---|---|---|---|
@@ -24,7 +24,7 @@ PRs and issues I've opened or reviewed across `podman-container-tools`, `contain
 | My Pull Request | [compat: backfill empty PortBindings and warn for API >= 1.52](https://github.com/podman-container-tools/podman/pull/30327) | `podman#30327` | Merged | — | Nov 24, 2026 8:40 AM by mheon |
 | Reviewing Pull Request | [Fix a lint warning on macOS (and FreeBSD)](https://github.com/podman-container-tools/container-libs/pull/1395) by mtrmac | `container-libs#1395` | Merged | Nov 25, 2026 9:22 AM | Nov 25, 2026 3:26 PM by mtrmac |
 | Reviewing Pull Request | [overlay: add a Volatile option, used for the context overlay](https://github.com/podman-container-tools/buildah/pull/7237) by fabric-inc | `buildah#7237` | Merged | Nov 25, 2026 9:02 AM | Nov 25, 2026 12:33 PM by Honny1 |
-| Reviewing Pull Request | [compat/api: limit secrets/create request body to 4MiB](https://github.com/podman-container-tools/podman/pull/30350) by boaz2026 | `podman#30350` | Merged | Nov 24, 2026 1:09 PM | Dec 1, 2026 1:19 PM by mheon |
+| Reviewing Pull Request | [compat/api: limit secrets/create request body to 4MiB](https://github.com/podman-container-tools/podman/pull/30350) by boaz2026 | `podman#30350` | Merged | Nov 24, 2026 1:09 PM | Dec 3, 2026 5:02 AM by boaz2026 |
 | Reviewing Pull Request | [api/compat: preserve author in image inspect responses](https://github.com/podman-container-tools/podman/pull/30339) by Elvand-Lie | `podman#30339` | Merged | Nov 23, 2026 1:16 PM | Nov 23, 2026 1:16 PM by ajoshua2004 |
 | Reviewing Pull Request | [Set NoInfra when cloning pods without an infra container](https://github.com/podman-container-tools/podman/pull/30349) by Honny1 | `podman#30349` | Merged | Nov 23, 2026 11:49 AM | Nov 24, 2026 7:29 AM by Luap99 |
 | Reviewing Pull Request | [Add support for unmasking read-only paths to --security-opt unmask](https://github.com/podman-container-tools/buildah/pull/7228) by lgimberis-ct | `buildah#7228` | Merged | Nov 23, 2026 10:44 AM | Nov 24, 2026 12:20 PM by Luap99 |
@@ -115,6 +115,7 @@ PRs and issues I've opened or reviewed across `podman-container-tools`, `contain
 | My Pull Request | [from: fix --chown/--chmod parsing in onbuild ADD/COPY](https://github.com/podman-container-tools/buildah/pull/7093) | `buildah#7093` | Merged | Oct 5, 2026 10:45 AM | Oct 23, 2026 11:10 AM by Honny1 |
 | My Pull Request | [imagebuildah: fix --link caching with rel dest](https://github.com/podman-container-tools/buildah/pull/7135) | `buildah#7135` | Merged | Oct 1, 2026 10:22 AM | Oct 7, 2026 8:41 PM by TomSweeneyRedHat |
 | Reviewing Pull Request | [feat: re-export pinned netlink crates](https://github.com/containers/netavark/pull/1521) by the-wondersmith | `netavark#1521` | Merged | Oct 7, 2026 2:40 PM | Oct 13, 2026 9:54 AM by Luap99 |
+| Reviewing Pull Request | [Don't leak sysctl.d drop-ins for internal networks](https://github.com/containers/netavark/pull/1498) by hcebke | `netavark#1498` | Closed | Oct 7, 2026 2:30 PM | Dec 2, 2026 10:03 AM by hcebke |
 | Reviewing Pull Request | [Add support for Dockerfile ADD --unpack flag](https://github.com/podman-container-tools/buildah/pull/6656) by tinovyatkin | `buildah#6656` | Closed | Oct 7, 2026 12:00 AM | Oct 7, 2026 3:55 AM by Honny1 |
 | Reviewing Pull Request | [manifest push: do not write digestfile or exit 0 on push error](https://github.com/podman-container-tools/buildah/pull/7137) by Thundercloud12 | `buildah#7137` | Merged | Oct 2, 2026 8:53 AM | Oct 2, 2026 8:53 AM by ajoshua2004 |
 

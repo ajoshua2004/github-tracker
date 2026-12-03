@@ -6,9 +6,11 @@
     "title": "Vendor: Update go.podman.io/common",
     "url": "https://github.com/podman-container-tools/podman/pull/29707",
     "author": "ajoshua2004",
-    "labels": [],
+    "labels": [
+        "locked - please file new issue/PR"
+    ],
     "created_at": "2026-09-02T20:16:28Z",
-    "updated_at": "2026-09-03T17:36:06Z",
+    "updated_at": "2026-12-03T01:35:37Z",
     "closed_at": "2026-09-03T17:36:06Z",
     "state": "merged",
     "draft": false,
