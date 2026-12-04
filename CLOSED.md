@@ -1,11 +1,19 @@
 # GitHub tracker for ajoshua2004: closed
-![Merged](https://img.shields.io/badge/Merged-33-purple) ![Reviewed](https://img.shields.io/badge/Reviewed-57-orange) ![Closed issues](https://img.shields.io/badge/Closed_issues-11-blue)
+![Merged](https://img.shields.io/badge/Merged-33-purple) ![Reviewed](https://img.shields.io/badge/Reviewed-58-orange) ![Closed issues](https://img.shields.io/badge/Closed_issues-11-blue)
 
 <br/>
 
-PRs and issues I've opened or reviewed across `podman-container-tools`, `containers`. Updated hourly on weekdays by GitHub Actions. Last updated **Dec 3, 2026 3:14 PM** (Eastern).
+PRs and issues I've opened or reviewed across `podman-container-tools`, `containers`. Updated hourly on weekdays by GitHub Actions. Last updated **Dec 4, 2026 3:45 AM** (Eastern).
 
 [← Open](README.md) · **Closed**
+
+## December 2026
+
+### Dec 3 – Dec 9 (this week)
+
+| Type | Title | Repo | Status | My last response | Last response |
+|---|---|---|---|---|---|
+| Reviewing Pull Request | [Add a minimal stdio-based method for running grpc](https://github.com/podman-container-tools/buildah/pull/7253) by nalind | `buildah#7253` | Merged | Dec 3, 2026 11:19 AM | Dec 3, 2026 11:19 AM by ajoshua2004 |
 
 ## November 2026
 
