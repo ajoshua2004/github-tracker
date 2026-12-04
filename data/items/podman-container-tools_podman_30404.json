@@ -8,9 +8,9 @@
     "author": "andrewdunndev",
     "labels": [],
     "created_at": "2026-11-30T14:07:52Z",
-    "updated_at": "2026-12-04T02:49:48Z",
-    "closed_at": null,
-    "state": "open",
+    "updated_at": "2026-12-04T09:29:41Z",
+    "closed_at": "2026-12-04T09:29:41Z",
+    "state": "merged",
     "draft": false,
     "roles": [
         "reviewer"
@@ -18,14 +18,14 @@
     "my_latest_review": "APPROVED",
     "my_last_response": "2026-11-30T22:06:59Z",
     "last_response": {
-        "at": "2026-12-04T02:49:47Z",
-        "by": "andrewdunndev"
+        "at": "2026-12-04T09:14:18Z",
+        "by": "Honny1"
     },
     "reviews": {
         "ajoshua2004": "APPROVED",
-        "Honny1": "COMMENTED",
+        "Honny1": "APPROVED",
         "andrewdunndev": "COMMENTED"
     },
     "requested_reviewers": [],
-    "merged_at": null
+    "merged_at": "2026-12-04T09:29:41Z"
 }

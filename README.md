@@ -1,9 +1,9 @@
 # GitHub tracker for ajoshua2004
-![My PRs](https://img.shields.io/badge/My_PRs-3-brightgreen) ![Drafts](https://img.shields.io/badge/Drafts-1-lightgrey) ![Reviewing](https://img.shields.io/badge/Reviewing-14-orange) ![Open issues](https://img.shields.io/badge/Open_issues-1-blue)
+![My PRs](https://img.shields.io/badge/My_PRs-3-brightgreen) ![Drafts](https://img.shields.io/badge/Drafts-1-lightgrey) ![Reviewing](https://img.shields.io/badge/Reviewing-14-orange) ![Open issues](https://img.shields.io/badge/Open_issues-2-blue)
 
 <br/>
 
-PRs and issues I've opened or reviewed across `podman-container-tools`, `containers`. Updated hourly on weekdays by GitHub Actions. Last updated **Dec 4, 2026 3:45 AM** (Eastern).
+PRs and issues I've opened or reviewed across `podman-container-tools`, `containers`. Updated hourly on weekdays by GitHub Actions. Last updated **Dec 4, 2026 1:57 PM** (Eastern).
 
 **Open** · [Closed →](CLOSED.md)
 
@@ -25,9 +25,9 @@ PRs and issues I've opened or reviewed across `podman-container-tools`, `contain
 
 | PR | Repo | Status | My last response | Last response |
 |---|---|---|---|---|
-| [kube generate: write Job backoffLimit from restart retries](https://github.com/podman-container-tools/podman/pull/30404) by andrewdunndev | `podman#30404` | Approved | Nov 30, 2026 5:06 PM | Dec 3, 2026 9:49 PM by andrewdunndev |
-| [image trust show: add --format option](https://github.com/podman-container-tools/podman/pull/30400) by i-OmSharma | `podman#30400` | Commented | Dec 3, 2026 3:13 PM | Dec 3, 2026 3:13 PM by ajoshua2004 |
-| [Preserve healthchecks in OCI images](https://github.com/podman-container-tools/buildah/pull/7220) by relativehysteria | `buildah#7220` | Commented | Nov 25, 2026 9:10 AM | Dec 3, 2026 1:53 PM by relativehysteria |
+| [Preserve healthchecks in OCI images](https://github.com/podman-container-tools/buildah/pull/7220) by relativehysteria | `buildah#7220` | Approved | Dec 4, 2026 1:22 PM | Dec 4, 2026 1:22 PM by ajoshua2004 |
+| [bind: fix the "is mounted" check in UnmountMountpoints](https://github.com/podman-container-tools/buildah/pull/7267) by kolyshkin | `buildah#7267` | Approved | Dec 4, 2026 1:08 PM | Dec 4, 2026 1:08 PM by ajoshua2004 |
+| [image trust show: add --format option](https://github.com/podman-container-tools/podman/pull/30400) by i-OmSharma | `podman#30400` | Approved | Dec 4, 2026 10:58 AM | Dec 4, 2026 10:58 AM by ajoshua2004 |
 | [kube play: preserve PVC ownership on first mount](https://github.com/podman-container-tools/podman/pull/30420) by LUX-ETVERITAS | `podman#30420` | Changes Requested | Dec 3, 2026 11:35 AM | Dec 3, 2026 11:35 AM by ajoshua2004 |
 | [Refactor: moving logic from internal to pkg/output](https://github.com/podman-container-tools/buildah/pull/7217) by hihry | `buildah#7217` | Changes Requested | Dec 3, 2026 11:21 AM | Dec 3, 2026 11:21 AM by ajoshua2004 |
 | [Compat API v1.50: DELETE /images platforms support, Fixes: #30163](https://github.com/podman-container-tools/podman/pull/30241) by jain-aadi | `podman#30241` | Changes Requested | Nov 12, 2026 12:34 PM | Dec 1, 2026 1:43 PM by Luap99 |
@@ -40,8 +40,9 @@ PRs and issues I've opened or reviewed across `podman-container-tools`, `contain
 | [Docs/clarify windows config paths](https://github.com/podman-container-tools/container-libs/pull/1041) by sahithicinchalapu | `container-libs#1041` | Commented | Sep 17, 2026 3:42 PM | Nov 3, 2026 8:33 AM by Honny1 |
 | [fix: allow broadcast and multicast traffic to reach container via por…](https://github.com/containers/netavark/pull/1494) by Rickydama3 | `netavark#1494` | Changes Requested | Oct 7, 2026 2:55 PM | Oct 7, 2026 2:55 PM by ajoshua2004 |
 
-## Issue (1)
+## Issue (2)
 
 | Issue | Repo | Status | My last response | Last response |
 |---|---|---|---|---|
+| [podman container prune: add --external support](https://github.com/podman-container-tools/podman/issues/30030) by c4rt0 | `podman#30030` | Open | Dec 4, 2026 1:56 PM | Dec 4, 2026 1:56 PM by ajoshua2004 |
 | [Compat API v1.48: implement POST /build/prune](https://github.com/podman-container-tools/podman/issues/30173) | `podman#30173` | Open | Nov 10, 2026 8:42 AM | Nov 10, 2026 8:42 AM by ajoshua2004 |
