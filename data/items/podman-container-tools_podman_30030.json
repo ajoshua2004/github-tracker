@@ -6,11 +6,9 @@
     "title": "podman container prune: add --external support",
     "url": "https://github.com/podman-container-tools/podman/issues/30030",
     "author": "c4rt0",
-    "labels": [
-        "stale-issue"
-    ],
+    "labels": [],
     "created_at": "2026-10-23T18:20:04Z",
-    "updated_at": "2026-12-04T18:56:18Z",
+    "updated_at": "2026-12-05T01:29:00Z",
     "closed_at": null,
     "state": "open",
     "state_reason": null,
