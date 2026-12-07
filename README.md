@@ -1,9 +1,9 @@
 # GitHub tracker for ajoshua2004
-![My PRs](https://img.shields.io/badge/My_PRs-3-brightgreen) ![Drafts](https://img.shields.io/badge/Drafts-1-lightgrey) ![Reviewing](https://img.shields.io/badge/Reviewing-14-orange) ![Open issues](https://img.shields.io/badge/Open_issues-2-blue)
+![My PRs](https://img.shields.io/badge/My_PRs-3-brightgreen) ![Drafts](https://img.shields.io/badge/Drafts-1-lightgrey) ![Reviewing](https://img.shields.io/badge/Reviewing-12-orange) ![Open issues](https://img.shields.io/badge/Open_issues-2-blue)
 
 <br/>
 
-PRs and issues I've opened or reviewed across `podman-container-tools`, `containers`. Updated hourly on weekdays by GitHub Actions. Last updated **Dec 4, 2026 9:55 PM** (Eastern).
+PRs and issues I've opened or reviewed across `podman-container-tools`, `containers`. Updated hourly on weekdays by GitHub Actions. Last updated **Dec 7, 2026 8:50 AM** (Eastern).
 
 **Open** · [Closed →](CLOSED.md)
 
@@ -21,16 +21,14 @@ PRs and issues I've opened or reviewed across `podman-container-tools`, `contain
 |---|---|---|---|---|
 | [internal/rpc/control: add DiskUsage and Prune](https://github.com/podman-container-tools/buildah/pull/7216) | `buildah#7216` | Draft | Nov 17, 2026 11:17 AM | Nov 17, 2026 11:17 AM by ajoshua2004 |
 
-## Reviewing Pull Request (14)
+## Reviewing Pull Request (12)
 
 | PR | Repo | Status | My last response | Last response |
 |---|---|---|---|---|
-| [Preserve healthchecks in OCI images](https://github.com/podman-container-tools/buildah/pull/7220) by relativehysteria | `buildah#7220` | Approved | Dec 4, 2026 1:22 PM | Dec 4, 2026 1:22 PM by ajoshua2004 |
-| [bind: fix the "is mounted" check in UnmountMountpoints](https://github.com/podman-container-tools/buildah/pull/7267) by kolyshkin | `buildah#7267` | Approved | Dec 4, 2026 1:08 PM | Dec 4, 2026 1:08 PM by ajoshua2004 |
-| [image trust show: add --format option](https://github.com/podman-container-tools/podman/pull/30400) by i-OmSharma | `podman#30400` | Approved | Dec 4, 2026 10:58 AM | Dec 4, 2026 10:58 AM by ajoshua2004 |
-| [kube play: preserve PVC ownership on first mount](https://github.com/podman-container-tools/podman/pull/30420) by LUX-ETVERITAS | `podman#30420` | Changes Requested | Dec 3, 2026 11:35 AM | Dec 3, 2026 11:35 AM by ajoshua2004 |
-| [Refactor: moving logic from internal to pkg/output](https://github.com/podman-container-tools/buildah/pull/7217) by hihry | `buildah#7217` | Changes Requested | Dec 3, 2026 11:21 AM | Dec 3, 2026 11:21 AM by ajoshua2004 |
-| [Compat API v1.50: DELETE /images platforms support, Fixes: #30163](https://github.com/podman-container-tools/podman/pull/30241) by jain-aadi | `podman#30241` | Changes Requested | Nov 12, 2026 12:34 PM | Dec 1, 2026 1:43 PM by Luap99 |
+| [kube play: preserve PVC ownership on first mount](https://github.com/podman-container-tools/podman/pull/30420) by LUX-ETVERITAS | `podman#30420` | Changes Requested | Dec 3, 2026 11:35 AM | Dec 7, 2026 8:31 AM by mheon |
+| [Refactor: moving logic from internal to pkg/buildoutput](https://github.com/podman-container-tools/buildah/pull/7217) by hihry | `buildah#7217` | Changes Requested | Dec 3, 2026 11:21 AM | Dec 3, 2026 11:21 AM by ajoshua2004 |
+| [Compat API v1.50: DELETE /images platforms support, Fixes: #30163](https://github.com/podman-container-tools/podman/pull/30241) by jain-aadi | `podman#30241` | Changes Requested | Nov 12, 2026 12:34 PM | Dec 6, 2026 6:39 AM by jain-aadi |
+| [Preserve healthchecks in OCI images](https://github.com/podman-container-tools/buildah/pull/7220) by relativehysteria | `buildah#7220` | Approved | Dec 4, 2026 1:22 PM | Dec 4, 2026 11:10 PM by relativehysteria |
 | [copier: keep the second on an unspecified mtime](https://github.com/podman-container-tools/buildah/pull/7260) by kaygaaf | `buildah#7260` | Changes Requested | Nov 30, 2026 1:07 PM | Nov 30, 2026 1:07 PM by ajoshua2004 |
 | [build: validate that --rm and --force-rm require --layers or --no-cache](https://github.com/podman-container-tools/podman/pull/30234) by tosin2013 | `podman#30234` | Commented | Nov 12, 2026 12:58 PM | Nov 30, 2026 8:10 AM by Honny1 |
 | [imagebuildah: make context overlay best-effort](https://github.com/podman-container-tools/buildah/pull/7180) by sairex53 | `buildah#7180` | Changes Requested | Oct 26, 2026 1:29 PM | Oct 29, 2026 5:42 AM by Honny1 |

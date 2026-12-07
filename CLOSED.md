@@ -1,9 +1,9 @@
 # GitHub tracker for ajoshua2004: closed
-![Merged](https://img.shields.io/badge/Merged-33-purple) ![Reviewed](https://img.shields.io/badge/Reviewed-59-orange) ![Closed issues](https://img.shields.io/badge/Closed_issues-11-blue)
+![Merged](https://img.shields.io/badge/Merged-33-purple) ![Reviewed](https://img.shields.io/badge/Reviewed-61-orange) ![Closed issues](https://img.shields.io/badge/Closed_issues-11-blue)
 
 <br/>
 
-PRs and issues I've opened or reviewed across `podman-container-tools`, `containers`. Updated hourly on weekdays by GitHub Actions. Last updated **Dec 4, 2026 9:55 PM** (Eastern).
+PRs and issues I've opened or reviewed across `podman-container-tools`, `containers`. Updated hourly on weekdays by GitHub Actions. Last updated **Dec 7, 2026 8:50 AM** (Eastern).
 
 [← Open](README.md) · **Closed**
 
@@ -13,6 +13,8 @@ PRs and issues I've opened or reviewed across `podman-container-tools`, `contain
 
 | Type | Title | Repo | Status | My last response | Last response |
 |---|---|---|---|---|---|
+| Reviewing Pull Request | [bind: fix the "is mounted" check in UnmountMountpoints](https://github.com/podman-container-tools/buildah/pull/7267) by kolyshkin | `buildah#7267` | Closed | Dec 4, 2026 1:08 PM | Dec 5, 2026 4:10 AM by kolyshkin |
+| Reviewing Pull Request | [image trust show: add --format option](https://github.com/podman-container-tools/podman/pull/30400) by i-OmSharma | `podman#30400` | Merged | Dec 4, 2026 10:58 AM | Dec 7, 2026 5:43 AM by Honny1 |
 | Reviewing Pull Request | [Add a minimal stdio-based method for running grpc](https://github.com/podman-container-tools/buildah/pull/7253) by nalind | `buildah#7253` | Merged | Dec 3, 2026 11:19 AM | Dec 3, 2026 11:19 AM by ajoshua2004 |
 
 ## November 2026
