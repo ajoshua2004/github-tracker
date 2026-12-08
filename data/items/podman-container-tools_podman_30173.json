@@ -10,10 +10,10 @@
         "kind/feature"
     ],
     "created_at": "2026-11-10T13:41:55Z",
-    "updated_at": "2026-11-10T13:42:19Z",
-    "closed_at": null,
-    "state": "open",
-    "state_reason": null,
+    "updated_at": "2026-12-08T14:46:51Z",
+    "closed_at": "2026-12-08T14:46:51Z",
+    "state": "closed",
+    "state_reason": "completed",
     "my_last_response": "2026-11-10T13:42:05Z",
     "last_response": {
         "at": "2026-11-10T13:42:05Z",

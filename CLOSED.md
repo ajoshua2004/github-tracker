@@ -1,9 +1,9 @@
 # GitHub tracker for ajoshua2004: closed
-![Merged](https://img.shields.io/badge/Merged-33-purple) ![Reviewed](https://img.shields.io/badge/Reviewed-61-orange) ![Closed issues](https://img.shields.io/badge/Closed_issues-11-blue)
+![Merged](https://img.shields.io/badge/Merged-34-purple) ![Reviewed](https://img.shields.io/badge/Reviewed-62-orange) ![Closed issues](https://img.shields.io/badge/Closed_issues-12-blue)
 
 <br/>
 
-PRs and issues I've opened or reviewed across `podman-container-tools`, `containers`. Updated hourly on weekdays by GitHub Actions. Last updated **Dec 7, 2026 9:08 PM** (Eastern).
+PRs and issues I've opened or reviewed across `podman-container-tools`, `containers`. Updated hourly on weekdays by GitHub Actions. Last updated **Dec 8, 2026 11:09 AM** (Eastern).
 
 [← Open](README.md) · **Closed**
 
@@ -13,6 +13,8 @@ PRs and issues I've opened or reviewed across `podman-container-tools`, `contain
 
 | Type | Title | Repo | Status | My last response | Last response |
 |---|---|---|---|---|---|
+| My Pull Request | [compat: add POST /build/prune](https://github.com/podman-container-tools/podman/pull/30372) | `podman#30372` | Merged | Dec 3, 2026 2:55 PM | Dec 8, 2026 8:48 AM by mheon |
+| Reviewing Pull Request | [bind: remove (not needed and broken) UnmountMountpoints](https://github.com/podman-container-tools/buildah/pull/7271) by kolyshkin | `buildah#7271` | Merged | Dec 7, 2026 2:16 PM | Dec 7, 2026 2:16 PM by ajoshua2004 |
 | Reviewing Pull Request | [bind: fix the "is mounted" check in UnmountMountpoints](https://github.com/podman-container-tools/buildah/pull/7267) by kolyshkin | `buildah#7267` | Closed | Dec 4, 2026 1:08 PM | Dec 5, 2026 4:10 AM by kolyshkin |
 | Reviewing Pull Request | [image trust show: add --format option](https://github.com/podman-container-tools/podman/pull/30400) by i-OmSharma | `podman#30400` | Merged | Dec 4, 2026 10:58 AM | Dec 7, 2026 5:43 AM by Honny1 |
 | Reviewing Pull Request | [Add a minimal stdio-based method for running grpc](https://github.com/podman-container-tools/buildah/pull/7253) by nalind | `buildah#7253` | Merged | Dec 3, 2026 11:19 AM | Dec 3, 2026 11:19 AM by ajoshua2004 |
@@ -62,6 +64,7 @@ PRs and issues I've opened or reviewed across `podman-container-tools`, `contain
 | Reviewing Pull Request | [compat/api: return 400 when secret Data is invalid base64](https://github.com/podman-container-tools/podman/pull/30152) by boaz2026 | `podman#30152` | Merged | Nov 10, 2026 11:10 AM | Nov 12, 2026 7:51 AM by boaz2026 |
 | Reviewing Pull Request | [fix(deps): update module github.com/spf13/pflag to v1.1.0](https://github.com/podman-container-tools/buildah/pull/7218) by renovate[bot] | `buildah#7218` | Merged | Nov 6, 2026 3:41 PM | Nov 6, 2026 3:41 PM by ajoshua2004 |
 | Reviewing Pull Request | [containers: don't panic on ancestor filters with a tag](https://github.com/podman-container-tools/buildah/pull/7215) by boaz2026 | `buildah#7215` | Merged | Nov 5, 2026 11:22 AM | Nov 9, 2026 12:16 AM by boaz2026 |
+| Issue | [Compat API v1.48: implement POST /build/prune](https://github.com/podman-container-tools/podman/issues/30173) | `podman#30173` | Completed | Nov 10, 2026 8:42 AM | Nov 10, 2026 8:42 AM by ajoshua2004 |
 
 ### Oct 29 – Nov 4
 
