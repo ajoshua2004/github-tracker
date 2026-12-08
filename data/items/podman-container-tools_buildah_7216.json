@@ -8,21 +8,23 @@
     "author": "ajoshua2004",
     "labels": [],
     "created_at": "2026-11-05T18:26:54Z",
-    "updated_at": "2026-12-08T13:15:06Z",
+    "updated_at": "2026-12-08T16:55:22Z",
     "closed_at": null,
     "state": "open",
     "draft": false,
     "roles": [
-        "author"
+        "author",
+        "reviewer"
     ],
-    "my_latest_review": null,
-    "my_last_response": "2026-12-07T20:34:22Z",
+    "my_latest_review": "COMMENTED",
+    "my_last_response": "2026-12-08T16:43:42Z",
     "last_response": {
-        "at": "2026-12-08T13:15:06Z",
-        "by": "Honny1"
+        "at": "2026-12-08T16:43:42Z",
+        "by": "ajoshua2004"
     },
     "reviews": {
-        "Honny1": "COMMENTED"
+        "Honny1": "COMMENTED",
+        "ajoshua2004": "COMMENTED"
     },
     "requested_reviewers": [],
     "merged_at": null
