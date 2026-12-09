@@ -1,0 +1,33 @@
+{
+    "type": "pull_request",
+    "organization": "podman-container-tools",
+    "repository": "podman",
+    "number": 30451,
+    "title": "compat: support /system/df verbose and API v1.52 legacy fields",
+    "url": "https://github.com/podman-container-tools/podman/pull/30451",
+    "author": "MuhammadAashirAslam",
+    "labels": [
+        "kind/api-change"
+    ],
+    "created_at": "2026-12-08T08:09:56Z",
+    "updated_at": "2026-12-09T20:21:59Z",
+    "closed_at": null,
+    "state": "open",
+    "draft": false,
+    "roles": [
+        "reviewer"
+    ],
+    "my_latest_review": "APPROVED",
+    "my_last_response": "2026-12-09T20:21:59Z",
+    "last_response": {
+        "at": "2026-12-09T20:21:59Z",
+        "by": "ajoshua2004"
+    },
+    "reviews": {
+        "Honny1": "APPROVED",
+        "MuhammadAashirAslam": "COMMENTED",
+        "ajoshua2004": "APPROVED"
+    },
+    "requested_reviewers": [],
+    "merged_at": null
+}

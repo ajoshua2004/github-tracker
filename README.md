@@ -1,9 +1,9 @@
 # GitHub tracker for ajoshua2004
-![My PRs](https://img.shields.io/badge/My_PRs-4-brightgreen) ![Drafts](https://img.shields.io/badge/Drafts-0-lightgrey) ![Reviewing](https://img.shields.io/badge/Reviewing-13-orange) ![Open issues](https://img.shields.io/badge/Open_issues-1-blue)
+![My PRs](https://img.shields.io/badge/My_PRs-4-brightgreen) ![Drafts](https://img.shields.io/badge/Drafts-0-lightgrey) ![Reviewing](https://img.shields.io/badge/Reviewing-18-orange) ![Open issues](https://img.shields.io/badge/Open_issues-1-blue)
 
 <br/>
 
-PRs and issues I've opened or reviewed across `podman-container-tools`, `containers`. Updated hourly on weekdays by GitHub Actions. Last updated **Dec 8, 2026 6:36 PM** (Eastern).
+PRs and issues I've opened or reviewed across `podman-container-tools`, `containers`. Updated hourly on weekdays by GitHub Actions. Last updated **Dec 9, 2026 3:36 PM** (Eastern).
 
 **Open** · [Closed →](CLOSED.md)
 
@@ -11,7 +11,7 @@ PRs and issues I've opened or reviewed across `podman-container-tools`, `contain
 
 | PR | Repo | Status | My last response | Last response |
 |---|---|---|---|---|
-| [images prune: add space limit flags](https://github.com/podman-container-tools/podman/pull/30458) | `podman#30458` | No reviews yet | — | — |
+| [images prune: add space limit flags](https://github.com/podman-container-tools/podman/pull/30458) | `podman#30458` | Honny1: Commented | Dec 9, 2026 1:27 PM | Dec 9, 2026 1:27 PM by ajoshua2004 |
 | [internal/rpc/control: add DiskUsage and Prune](https://github.com/podman-container-tools/buildah/pull/7216) | `buildah#7216` | Honny1: Commented | Dec 8, 2026 11:43 AM | Dec 8, 2026 11:43 AM by ajoshua2004 |
 | [Add test dependencies targets and TESTING.md](https://github.com/podman-container-tools/container-libs/pull/1188) | `container-libs#1188` | mtrmac: Commented, Honny1: Commented, mheon: Commented | Nov 12, 2026 1:32 PM | Nov 12, 2026 3:25 PM by mtrmac |
 | [Add AnnotationsOr field to hooks schema for OR-matching](https://github.com/podman-container-tools/container-libs/pull/1112) | `container-libs#1112` | No reviews yet | Nov 3, 2026 9:11 AM | Nov 6, 2026 12:56 PM by mtrmac |
@@ -20,11 +20,16 @@ PRs and issues I've opened or reviewed across `podman-container-tools`, `contain
 
 _None_
 
-## Reviewing Pull Request (13)
+## Reviewing Pull Request (18)
 
 | PR | Repo | Status | My last response | Last response |
 |---|---|---|---|---|
-| [commit: keep setuid, setgid and sticky bits on pulled-up directories](https://github.com/podman-container-tools/buildah/pull/7272) by EddyPronk | `buildah#7272` | Approved | Dec 8, 2026 11:05 AM | Dec 8, 2026 2:13 PM by EddyPronk |
+| [Support custom runtime selection for remote container creation](https://github.com/podman-container-tools/podman/pull/30446) by awphi | `podman#30446` | Commented | Dec 9, 2026 3:34 PM | Dec 9, 2026 3:34 PM by ajoshua2004 |
+| [compat: support /system/df verbose and API v1.52 legacy fields](https://github.com/podman-container-tools/podman/pull/30451) by MuhammadAashirAslam | `podman#30451` | Approved | Dec 9, 2026 3:21 PM | Dec 9, 2026 3:21 PM by ajoshua2004 |
+| [Fix including of modified files on checkpoint](https://github.com/podman-container-tools/podman/pull/30470) by simonbrauner | `podman#30470` | Commented | Dec 9, 2026 3:16 PM | Dec 9, 2026 3:16 PM by ajoshua2004 |
+| [fix(copier): handle globs in special-character paths](https://github.com/podman-container-tools/buildah/pull/7270) by Garvity | `buildah#7270` | Commented | Dec 9, 2026 2:56 PM | Dec 9, 2026 2:56 PM by ajoshua2004 |
+| [kube play: add support for replacing volumes](https://github.com/podman-container-tools/podman/pull/30468) by veronnicka | `podman#30468` | Commented | Dec 9, 2026 2:36 PM | Dec 9, 2026 2:36 PM by ajoshua2004 |
+| [Add podman image create event](https://github.com/podman-container-tools/podman/pull/30459) by ashley-cui | `podman#30459` | Commented | Dec 9, 2026 2:18 PM | Dec 9, 2026 2:18 PM by ajoshua2004 |
 | [fix: allow broadcast and multicast traffic to reach container via por…](https://github.com/containers/netavark/pull/1494) by Rickydama3 | `netavark#1494` | Changes Requested | Oct 7, 2026 2:55 PM | Dec 7, 2026 8:52 AM by fpob |
 | [kube play: preserve PVC ownership on first mount](https://github.com/podman-container-tools/podman/pull/30420) by LUX-ETVERITAS | `podman#30420` | Changes Requested | Dec 3, 2026 11:35 AM | Dec 7, 2026 8:31 AM by mheon |
 | [Refactor: moving logic from internal to pkg/buildoutput](https://github.com/podman-container-tools/buildah/pull/7217) by hihry | `buildah#7217` | Changes Requested | Dec 3, 2026 11:21 AM | Dec 3, 2026 11:21 AM by ajoshua2004 |

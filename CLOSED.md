@@ -1,9 +1,9 @@
 # GitHub tracker for ajoshua2004: closed
-![Merged](https://img.shields.io/badge/Merged-34-purple) ![Reviewed](https://img.shields.io/badge/Reviewed-62-orange) ![Closed issues](https://img.shields.io/badge/Closed_issues-12-blue)
+![Merged](https://img.shields.io/badge/Merged-34-purple) ![Reviewed](https://img.shields.io/badge/Reviewed-63-orange) ![Closed issues](https://img.shields.io/badge/Closed_issues-12-blue)
 
 <br/>
 
-PRs and issues I've opened or reviewed across `podman-container-tools`, `containers`. Updated hourly on weekdays by GitHub Actions. Last updated **Dec 8, 2026 6:36 PM** (Eastern).
+PRs and issues I've opened or reviewed across `podman-container-tools`, `containers`. Updated hourly on weekdays by GitHub Actions. Last updated **Dec 9, 2026 3:36 PM** (Eastern).
 
 [← Open](README.md) · **Closed**
 
@@ -14,6 +14,7 @@ PRs and issues I've opened or reviewed across `podman-container-tools`, `contain
 | Type | Title | Repo | Status | My last response | Last response |
 |---|---|---|---|---|---|
 | My Pull Request | [compat: add POST /build/prune](https://github.com/podman-container-tools/podman/pull/30372) | `podman#30372` | Merged | Dec 3, 2026 2:55 PM | Dec 8, 2026 8:48 AM by mheon |
+| Reviewing Pull Request | [commit: keep setuid, setgid and sticky bits on pulled-up directories](https://github.com/podman-container-tools/buildah/pull/7272) by EddyPronk | `buildah#7272` | Merged | Dec 8, 2026 11:05 AM | Dec 9, 2026 5:20 AM by Honny1 |
 | Reviewing Pull Request | [bind: remove (not needed and broken) UnmountMountpoints](https://github.com/podman-container-tools/buildah/pull/7271) by kolyshkin | `buildah#7271` | Merged | Dec 7, 2026 2:16 PM | Dec 7, 2026 2:16 PM by ajoshua2004 |
 | Reviewing Pull Request | [bind: fix the "is mounted" check in UnmountMountpoints](https://github.com/podman-container-tools/buildah/pull/7267) by kolyshkin | `buildah#7267` | Closed | Dec 4, 2026 1:08 PM | Dec 5, 2026 4:10 AM by kolyshkin |
 | Reviewing Pull Request | [image trust show: add --format option](https://github.com/podman-container-tools/podman/pull/30400) by i-OmSharma | `podman#30400` | Merged | Dec 4, 2026 10:58 AM | Dec 7, 2026 5:43 AM by Honny1 |
