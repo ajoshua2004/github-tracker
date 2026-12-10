@@ -3,7 +3,7 @@
 
 <br/>
 
-PRs and issues I've opened or reviewed across `podman-container-tools`, `containers`. Updated hourly on weekdays by GitHub Actions. Last updated **Dec 9, 2026 3:36 PM** (Eastern).
+PRs and issues I've opened or reviewed across `podman-container-tools`, `containers`. Updated hourly on weekdays by GitHub Actions. Last updated **Dec 9, 2026 10:11 PM** (Eastern).
 
 **Open** · [Closed →](CLOSED.md)
 
@@ -24,6 +24,8 @@ _None_
 
 | PR | Repo | Status | My last response | Last response |
 |---|---|---|---|---|
+| [Preserve healthchecks in OCI images](https://github.com/podman-container-tools/buildah/pull/7220) by relativehysteria | `buildah#7220` | Approved | Dec 4, 2026 1:22 PM | Dec 9, 2026 7:28 PM by TomSweeneyRedHat |
+| [copier: keep the second on an unspecified mtime](https://github.com/podman-container-tools/buildah/pull/7260) by kaygaaf | `buildah#7260` | Changes Requested | Nov 30, 2026 1:07 PM | Dec 9, 2026 7:00 PM by TomSweeneyRedHat |
 | [Support custom runtime selection for remote container creation](https://github.com/podman-container-tools/podman/pull/30446) by awphi | `podman#30446` | Commented | Dec 9, 2026 3:34 PM | Dec 9, 2026 3:34 PM by ajoshua2004 |
 | [compat: support /system/df verbose and API v1.52 legacy fields](https://github.com/podman-container-tools/podman/pull/30451) by MuhammadAashirAslam | `podman#30451` | Approved | Dec 9, 2026 3:21 PM | Dec 9, 2026 3:21 PM by ajoshua2004 |
 | [Fix including of modified files on checkpoint](https://github.com/podman-container-tools/podman/pull/30470) by simonbrauner | `podman#30470` | Commented | Dec 9, 2026 3:16 PM | Dec 9, 2026 3:16 PM by ajoshua2004 |
@@ -34,8 +36,6 @@ _None_
 | [kube play: preserve PVC ownership on first mount](https://github.com/podman-container-tools/podman/pull/30420) by LUX-ETVERITAS | `podman#30420` | Changes Requested | Dec 3, 2026 11:35 AM | Dec 7, 2026 8:31 AM by mheon |
 | [Refactor: moving logic from internal to pkg/buildoutput](https://github.com/podman-container-tools/buildah/pull/7217) by hihry | `buildah#7217` | Changes Requested | Dec 3, 2026 11:21 AM | Dec 3, 2026 11:21 AM by ajoshua2004 |
 | [Compat API v1.50: DELETE /images platforms support, Fixes: #30163](https://github.com/podman-container-tools/podman/pull/30241) by jain-aadi | `podman#30241` | Changes Requested | Nov 12, 2026 12:34 PM | Dec 6, 2026 6:39 AM by jain-aadi |
-| [Preserve healthchecks in OCI images](https://github.com/podman-container-tools/buildah/pull/7220) by relativehysteria | `buildah#7220` | Approved | Dec 4, 2026 1:22 PM | Dec 4, 2026 11:10 PM by relativehysteria |
-| [copier: keep the second on an unspecified mtime](https://github.com/podman-container-tools/buildah/pull/7260) by kaygaaf | `buildah#7260` | Changes Requested | Nov 30, 2026 1:07 PM | Nov 30, 2026 1:07 PM by ajoshua2004 |
 | [build: validate that --rm and --force-rm require --layers or --no-cache](https://github.com/podman-container-tools/podman/pull/30234) by tosin2013 | `podman#30234` | Commented | Nov 12, 2026 12:58 PM | Nov 30, 2026 8:10 AM by Honny1 |
 | [imagebuildah: make context overlay best-effort](https://github.com/podman-container-tools/buildah/pull/7180) by sairex53 | `buildah#7180` | Changes Requested | Oct 26, 2026 1:29 PM | Oct 29, 2026 5:42 AM by Honny1 |
 | [imagebuildah: resolve ARG before additional context lookup](https://github.com/podman-container-tools/buildah/pull/7181) by sairex53 | `buildah#7181` | Changes Requested | Oct 26, 2026 10:25 AM | Oct 29, 2026 5:41 AM by Honny1 |
