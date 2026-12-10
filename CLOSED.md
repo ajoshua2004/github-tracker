@@ -3,13 +3,13 @@
 
 <br/>
 
-PRs and issues I've opened or reviewed across `podman-container-tools`, `containers`. Updated hourly on weekdays by GitHub Actions. Last updated **Dec 9, 2026 10:11 PM** (Eastern).
+PRs and issues I've opened or reviewed across `podman-container-tools`, `containers`. Updated hourly on weekdays by GitHub Actions. Last updated **Dec 10, 2026 11:38 AM** (Eastern).
 
 [← Open](README.md) · **Closed**
 
 ## December 2026
 
-### Dec 3 – Dec 9 (this week)
+### Dec 3 – Dec 9
 
 | Type | Title | Repo | Status | My last response | Last response |
 |---|---|---|---|---|---|

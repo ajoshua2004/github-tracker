@@ -10,7 +10,7 @@
         "kind/api-change"
     ],
     "created_at": "2026-12-08T08:09:56Z",
-    "updated_at": "2026-12-09T20:21:59Z",
+    "updated_at": "2026-12-10T14:38:15Z",
     "closed_at": null,
     "state": "open",
     "draft": false,
@@ -28,6 +28,9 @@
         "MuhammadAashirAslam": "COMMENTED",
         "ajoshua2004": "APPROVED"
     },
-    "requested_reviewers": [],
+    "requested_reviewers": [
+        "mheon",
+        "Luap99"
+    ],
     "merged_at": null
 }
