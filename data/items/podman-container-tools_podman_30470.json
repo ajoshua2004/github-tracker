@@ -8,9 +8,9 @@
     "author": "simonbrauner",
     "labels": [],
     "created_at": "2026-12-09T14:44:05Z",
-    "updated_at": "2026-12-10T15:58:20Z",
-    "closed_at": null,
-    "state": "open",
+    "updated_at": "2026-12-10T18:38:32Z",
+    "closed_at": "2026-12-10T18:38:32Z",
+    "state": "merged",
     "draft": false,
     "roles": [
         "reviewer"
@@ -18,14 +18,15 @@
     "my_latest_review": "APPROVED",
     "my_last_response": "2026-12-10T15:58:20Z",
     "last_response": {
-        "at": "2026-12-10T15:58:20Z",
-        "by": "ajoshua2004"
+        "at": "2026-12-10T18:31:13Z",
+        "by": "mheon"
     },
     "reviews": {
-        "Luap99": "COMMENTED",
+        "Luap99": "APPROVED",
         "simonbrauner": "COMMENTED",
-        "ajoshua2004": "APPROVED"
+        "ajoshua2004": "APPROVED",
+        "mheon": "APPROVED"
     },
     "requested_reviewers": [],
-    "merged_at": null
+    "merged_at": "2026-12-10T18:38:32Z"
 }

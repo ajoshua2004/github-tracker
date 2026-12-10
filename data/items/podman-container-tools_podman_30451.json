@@ -10,9 +10,9 @@
         "kind/api-change"
     ],
     "created_at": "2026-12-08T08:09:56Z",
-    "updated_at": "2026-12-10T14:38:15Z",
-    "closed_at": null,
-    "state": "open",
+    "updated_at": "2026-12-10T18:13:25Z",
+    "closed_at": "2026-12-10T18:13:25Z",
+    "state": "merged",
     "draft": false,
     "roles": [
         "reviewer"
@@ -20,17 +20,17 @@
     "my_latest_review": "APPROVED",
     "my_last_response": "2026-12-09T20:21:59Z",
     "last_response": {
-        "at": "2026-12-09T20:21:59Z",
-        "by": "ajoshua2004"
+        "at": "2026-12-10T18:13:16Z",
+        "by": "Luap99"
     },
     "reviews": {
         "Honny1": "APPROVED",
         "MuhammadAashirAslam": "COMMENTED",
-        "ajoshua2004": "APPROVED"
+        "ajoshua2004": "APPROVED",
+        "Luap99": "APPROVED"
     },
     "requested_reviewers": [
-        "mheon",
-        "Luap99"
+        "mheon"
     ],
-    "merged_at": null
+    "merged_at": "2026-12-10T18:13:25Z"
 }

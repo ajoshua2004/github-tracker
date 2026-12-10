@@ -8,28 +8,25 @@
     "author": "Garvity",
     "labels": [],
     "created_at": "2026-12-05T06:29:15Z",
-    "updated_at": "2026-12-10T09:55:41Z",
+    "updated_at": "2026-12-10T17:17:29Z",
     "closed_at": null,
     "state": "open",
     "draft": false,
     "roles": [
-        "reviewer",
-        "review_requested"
+        "reviewer"
     ],
-    "my_latest_review": "COMMENTED",
-    "my_last_response": "2026-12-09T19:56:06Z",
+    "my_latest_review": "APPROVED",
+    "my_last_response": "2026-12-10T17:17:28Z",
     "last_response": {
-        "at": "2026-12-10T09:55:36Z",
-        "by": "Garvity"
+        "at": "2026-12-10T17:17:28Z",
+        "by": "ajoshua2004"
     },
     "reviews": {
         "copilot-pull-request-reviewer[bot]": "COMMENTED",
         "Honny1": "COMMENTED",
         "Garvity": "COMMENTED",
-        "ajoshua2004": "COMMENTED"
+        "ajoshua2004": "APPROVED"
     },
-    "requested_reviewers": [
-        "ajoshua2004"
-    ],
+    "requested_reviewers": [],
     "merged_at": null
 }

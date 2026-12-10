@@ -1,9 +1,9 @@
 # GitHub tracker for ajoshua2004
-![My PRs](https://img.shields.io/badge/My_PRs-4-brightgreen) ![Drafts](https://img.shields.io/badge/Drafts-0-lightgrey) ![Reviewing](https://img.shields.io/badge/Reviewing-19-orange) ![Open issues](https://img.shields.io/badge/Open_issues-1-blue)
+![My PRs](https://img.shields.io/badge/My_PRs-4-brightgreen) ![Drafts](https://img.shields.io/badge/Drafts-0-lightgrey) ![Reviewing](https://img.shields.io/badge/Reviewing-17-orange) ![Open issues](https://img.shields.io/badge/Open_issues-1-blue)
 
 <br/>
 
-PRs and issues I've opened or reviewed across `podman-container-tools`, `containers`. Updated hourly on weekdays by GitHub Actions. Last updated **Dec 10, 2026 11:38 AM** (Eastern).
+PRs and issues I've opened or reviewed across `podman-container-tools`, `containers`. Updated hourly on weekdays by GitHub Actions. Last updated **Dec 10, 2026 1:44 PM** (Eastern).
 
 **Open** · [Closed →](CLOSED.md)
 
@@ -20,19 +20,17 @@ PRs and issues I've opened or reviewed across `podman-container-tools`, `contain
 
 _None_
 
-## Reviewing Pull Request (19)
+## Reviewing Pull Request (17)
 
 | PR | Repo | Status | My last response | Last response |
 |---|---|---|---|---|
+| [fix(copier): handle globs in special-character paths](https://github.com/podman-container-tools/buildah/pull/7270) by Garvity | `buildah#7270` | Approved | Dec 10, 2026 12:17 PM | Dec 10, 2026 12:17 PM by ajoshua2004 |
 | [Support custom runtime selection for remote container creation](https://github.com/podman-container-tools/podman/pull/30446) by awphi | `podman#30446` | Approved | Dec 10, 2026 11:08 AM | Dec 10, 2026 11:28 AM by mheon |
 | [podman system connection list: fix --quiet flag description](https://github.com/podman-container-tools/podman/pull/30478) by ROKUMATE | `podman#30478` | Approved | Dec 10, 2026 11:12 AM | Dec 10, 2026 11:12 AM by ajoshua2004 |
-| [Fix including of modified files on checkpoint](https://github.com/podman-container-tools/podman/pull/30470) by simonbrauner | `podman#30470` | Approved | Dec 10, 2026 10:58 AM | Dec 10, 2026 10:58 AM by ajoshua2004 |
 | [kube play: add support for replacing volumes](https://github.com/podman-container-tools/podman/pull/30468) by veronnicka | `podman#30468` | Approved | Dec 10, 2026 10:53 AM | Dec 10, 2026 10:53 AM by ajoshua2004 |
 | [Preserve healthchecks in OCI images](https://github.com/podman-container-tools/buildah/pull/7220) by relativehysteria | `buildah#7220` | Approved | Dec 4, 2026 1:22 PM | Dec 10, 2026 9:37 AM by relativehysteria |
-| [compat: support /system/df verbose and API v1.52 legacy fields](https://github.com/podman-container-tools/podman/pull/30451) by MuhammadAashirAslam | `podman#30451` | Approved | Dec 9, 2026 3:21 PM | Dec 9, 2026 3:21 PM by ajoshua2004 |
 | [Fix .dockerignore wildcard negation directory descent](https://github.com/podman-container-tools/buildah/pull/6927) by Honny1 | `buildah#6927` | Approved | Nov 24, 2026 1:10 PM | Dec 10, 2026 8:18 AM by tom--pollard |
 | [kube play: preserve PVC ownership on first mount](https://github.com/podman-container-tools/podman/pull/30420) by LUX-ETVERITAS | `podman#30420` | Changes Requested | Dec 3, 2026 11:35 AM | Dec 10, 2026 5:24 AM by LUX-ETVERITAS |
-| [fix(copier): handle globs in special-character paths](https://github.com/podman-container-tools/buildah/pull/7270) by Garvity | `buildah#7270` | Commented | Dec 9, 2026 2:56 PM | Dec 10, 2026 4:55 AM by Garvity |
 | [Add podman image create event](https://github.com/podman-container-tools/podman/pull/30459) by ashley-cui | `podman#30459` | Commented | Dec 9, 2026 2:18 PM | Dec 9, 2026 10:42 PM by danishprakash |
 | [copier: keep the second on an unspecified mtime](https://github.com/podman-container-tools/buildah/pull/7260) by kaygaaf | `buildah#7260` | Changes Requested | Nov 30, 2026 1:07 PM | Dec 9, 2026 7:00 PM by TomSweeneyRedHat |
 | [fix: allow broadcast and multicast traffic to reach container via por…](https://github.com/containers/netavark/pull/1494) by Rickydama3 | `netavark#1494` | Changes Requested | Oct 7, 2026 2:55 PM | Dec 7, 2026 8:52 AM by fpob |
