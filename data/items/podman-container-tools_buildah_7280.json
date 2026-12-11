@@ -1,0 +1,30 @@
+{
+    "type": "pull_request",
+    "organization": "podman-container-tools",
+    "repository": "buildah",
+    "number": 7280,
+    "title": "imagebuildah: Honour TMPDIR when tagging cached images",
+    "url": "https://github.com/podman-container-tools/buildah/pull/7280",
+    "author": "tom--pollard",
+    "labels": [],
+    "created_at": "2026-12-10T16:43:31Z",
+    "updated_at": "2026-12-11T05:07:55Z",
+    "closed_at": null,
+    "state": "open",
+    "draft": false,
+    "roles": [
+        "reviewer"
+    ],
+    "my_latest_review": "APPROVED",
+    "my_last_response": "2026-12-11T05:07:55Z",
+    "last_response": {
+        "at": "2026-12-11T05:07:55Z",
+        "by": "ajoshua2004"
+    },
+    "reviews": {
+        "ajoshua2004": "APPROVED",
+        "tom--pollard": "COMMENTED"
+    },
+    "requested_reviewers": [],
+    "merged_at": null
+}

@@ -1,9 +1,9 @@
 # GitHub tracker for ajoshua2004: closed
-![Merged](https://img.shields.io/badge/Merged-34-purple) ![Reviewed](https://img.shields.io/badge/Reviewed-65-orange) ![Closed issues](https://img.shields.io/badge/Closed_issues-12-blue)
+![Merged](https://img.shields.io/badge/Merged-34-purple) ![Reviewed](https://img.shields.io/badge/Reviewed-66-orange) ![Closed issues](https://img.shields.io/badge/Closed_issues-12-blue)
 
 <br/>
 
-PRs and issues I've opened or reviewed across `podman-container-tools`, `containers`. Updated hourly on weekdays by GitHub Actions. Last updated **Dec 10, 2026 1:44 PM** (Eastern).
+PRs and issues I've opened or reviewed across `podman-container-tools`, `containers`. Updated hourly on weekdays by GitHub Actions. Last updated **Dec 11, 2026 12:55 AM** (Eastern).
 
 [← Open](README.md) · **Closed**
 
@@ -13,6 +13,7 @@ PRs and issues I've opened or reviewed across `podman-container-tools`, `contain
 
 | Type | Title | Repo | Status | My last response | Last response |
 |---|---|---|---|---|---|
+| Reviewing Pull Request | [podman system connection list: fix --quiet flag description](https://github.com/podman-container-tools/podman/pull/30478) by ROKUMATE | `podman#30478` | Merged | Dec 10, 2026 11:12 AM | Dec 10, 2026 4:34 PM by mheon |
 | Reviewing Pull Request | [Fix including of modified files on checkpoint](https://github.com/podman-container-tools/podman/pull/30470) by simonbrauner | `podman#30470` | Merged | Dec 10, 2026 10:58 AM | Dec 10, 2026 1:31 PM by mheon |
 
 ### Dec 3 – Dec 9
