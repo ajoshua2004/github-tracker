@@ -1,0 +1,29 @@
+{
+    "type": "pull_request",
+    "organization": "podman-container-tools",
+    "repository": "buildah",
+    "number": 7286,
+    "title": "fix(config): validate --port values and stop splitting them at commas",
+    "url": "https://github.com/podman-container-tools/buildah/pull/7286",
+    "author": "boaz2026",
+    "labels": [],
+    "created_at": "2026-12-14T15:24:15Z",
+    "updated_at": "2026-12-14T18:06:54Z",
+    "closed_at": null,
+    "state": "open",
+    "draft": false,
+    "roles": [
+        "reviewer"
+    ],
+    "my_latest_review": "COMMENTED",
+    "my_last_response": "2026-12-14T18:06:54Z",
+    "last_response": {
+        "at": "2026-12-14T18:06:54Z",
+        "by": "ajoshua2004"
+    },
+    "reviews": {
+        "ajoshua2004": "COMMENTED"
+    },
+    "requested_reviewers": [],
+    "merged_at": null
+}
