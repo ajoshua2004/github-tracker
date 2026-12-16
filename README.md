@@ -1,9 +1,9 @@
 # GitHub tracker for ajoshua2004
-![My PRs](https://img.shields.io/badge/My_PRs-4-brightgreen) ![Drafts](https://img.shields.io/badge/Drafts-0-lightgrey) ![Reviewing](https://img.shields.io/badge/Reviewing-16-orange) ![Open issues](https://img.shields.io/badge/Open_issues-1-blue)
+![My PRs](https://img.shields.io/badge/My_PRs-4-brightgreen) ![Drafts](https://img.shields.io/badge/Drafts-0-lightgrey) ![Reviewing](https://img.shields.io/badge/Reviewing-17-orange) ![Open issues](https://img.shields.io/badge/Open_issues-1-blue)
 
 <br/>
 
-PRs and issues I've opened or reviewed across `podman-container-tools`, `containers`. Updated hourly on weekdays by GitHub Actions. Last updated **Dec 16, 2026 2:36 PM** (Eastern).
+PRs and issues I've opened or reviewed across `podman-container-tools`, `containers`. Updated hourly on weekdays by GitHub Actions. Last updated **Dec 16, 2026 4:07 PM** (Eastern).
 
 **Open** · [Closed →](CLOSED.md)
 
@@ -20,11 +20,12 @@ PRs and issues I've opened or reviewed across `podman-container-tools`, `contain
 
 _None_
 
-## Reviewing Pull Request (16)
+## Reviewing Pull Request (17)
 
 | PR | Repo | Status | My last response | Last response |
 |---|---|---|---|---|
-| [fix(config): validate --port values and stop splitting them at commas](https://github.com/podman-container-tools/buildah/pull/7286) by boaz2026 | `buildah#7286` | Approved | Dec 15, 2026 2:05 PM | Dec 16, 2026 2:26 PM by boaz2026 |
+| [fix(config): validate --port values and stop splitting them at commas](https://github.com/podman-container-tools/buildah/pull/7286) by boaz2026 | `buildah#7286` | Approved | Dec 15, 2026 2:05 PM | Dec 16, 2026 3:10 PM by boaz2026 |
+| [machine: keep the default connection when removing another machine](https://github.com/podman-container-tools/podman/pull/30535) by ROKUMATE | `podman#30535` | Approved | Dec 16, 2026 2:38 PM | Dec 16, 2026 2:38 PM by ajoshua2004 |
 | [fix(copier): handle globs in special-character paths](https://github.com/podman-container-tools/buildah/pull/7270) by Garvity | `buildah#7270` | Approved | Dec 10, 2026 12:17 PM | Dec 16, 2026 10:38 AM by Honny1 |
 | [kube down: avoid duplicate removal of declared PVCs](https://github.com/podman-container-tools/podman/pull/30490) by veronnicka | `podman#30490` | Changes Requested | Dec 11, 2026 11:23 AM | Dec 16, 2026 8:52 AM by danishprakash |
 | [Fix .dockerignore wildcard negation directory descent](https://github.com/podman-container-tools/buildah/pull/6927) by Honny1 | `buildah#6927` | Approved | Nov 24, 2026 1:10 PM | Dec 16, 2026 7:39 AM by Honny1 |
