@@ -8,9 +8,9 @@
     "author": "tom--pollard",
     "labels": [],
     "created_at": "2026-12-10T16:43:31Z",
-    "updated_at": "2026-12-15T19:07:49Z",
-    "closed_at": null,
-    "state": "open",
+    "updated_at": "2026-12-16T12:16:19Z",
+    "closed_at": "2026-12-16T12:16:19Z",
+    "state": "merged",
     "draft": false,
     "roles": [
         "reviewer"
@@ -18,13 +18,14 @@
     "my_latest_review": "APPROVED",
     "my_last_response": "2026-12-15T19:07:49Z",
     "last_response": {
-        "at": "2026-12-15T19:07:49Z",
-        "by": "ajoshua2004"
+        "at": "2026-12-16T12:02:03Z",
+        "by": "Honny1"
     },
     "reviews": {
         "ajoshua2004": "APPROVED",
-        "tom--pollard": "COMMENTED"
+        "tom--pollard": "COMMENTED",
+        "Honny1": "APPROVED"
     },
     "requested_reviewers": [],
-    "merged_at": null
+    "merged_at": "2026-12-16T12:16:19Z"
 }

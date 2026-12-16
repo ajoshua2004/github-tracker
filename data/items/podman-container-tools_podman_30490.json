@@ -8,24 +8,29 @@
     "author": "veronnicka",
     "labels": [],
     "created_at": "2026-12-11T12:54:05Z",
-    "updated_at": "2026-12-15T15:15:04Z",
+    "updated_at": "2026-12-16T13:52:13Z",
     "closed_at": null,
     "state": "open",
     "draft": false,
     "roles": [
-        "reviewer"
+        "reviewer",
+        "review_requested"
     ],
     "my_latest_review": "CHANGES_REQUESTED",
     "my_last_response": "2026-12-11T16:23:28Z",
     "last_response": {
-        "at": "2026-12-15T15:15:04Z",
-        "by": "Honny1"
+        "at": "2026-12-16T13:52:13Z",
+        "by": "danishprakash"
     },
     "reviews": {
         "ajoshua2004": "CHANGES_REQUESTED",
         "veronnicka": "COMMENTED",
-        "Honny1": "CHANGES_REQUESTED"
+        "Honny1": "APPROVED",
+        "giuseppe": "APPROVED",
+        "danishprakash": "COMMENTED"
     },
-    "requested_reviewers": [],
+    "requested_reviewers": [
+        "ajoshua2004"
+    ],
     "merged_at": null
 }
