@@ -3,7 +3,7 @@
 
 <br/>
 
-PRs and issues I've opened or reviewed across `podman-container-tools`, `containers`. Updated hourly on weekdays by GitHub Actions. Last updated **Dec 15, 2026 5:07 AM** (Eastern).
+PRs and issues I've opened or reviewed across `podman-container-tools`, `containers`. Updated hourly on weekdays by GitHub Actions. Last updated **Dec 16, 2026 12:58 AM** (Eastern).
 
 **Open** · [Closed →](CLOSED.md)
 
@@ -11,7 +11,7 @@ PRs and issues I've opened or reviewed across `podman-container-tools`, `contain
 
 | PR | Repo | Status | My last response | Last response |
 |---|---|---|---|---|
-| [containers: support pruning external storage containers](https://github.com/podman-container-tools/podman/pull/30519) | `podman#30519` | mheon: Commented | — | Dec 14, 2026 4:42 PM by mheon |
+| [containers: support pruning external storage containers](https://github.com/podman-container-tools/podman/pull/30519) | `podman#30519` | mheon: Commented | Dec 15, 2026 1:49 PM | Dec 15, 2026 1:58 PM by mheon |
 | [images prune: add space limit flags](https://github.com/podman-container-tools/podman/pull/30458) | `podman#30458` | Honny1: Commented, mheon: Commented | Dec 11, 2026 2:40 PM | Dec 11, 2026 2:40 PM by ajoshua2004 |
 | [internal/rpc/control: add DiskUsage and Prune](https://github.com/podman-container-tools/buildah/pull/7216) | `buildah#7216` | Honny1: Commented | Dec 8, 2026 11:43 AM | Dec 8, 2026 11:43 AM by ajoshua2004 |
 | [Add test dependencies targets and TESTING.md](https://github.com/podman-container-tools/container-libs/pull/1188) | `container-libs#1188` | mtrmac: Commented, Honny1: Commented, mheon: Commented | Nov 12, 2026 1:32 PM | Nov 12, 2026 3:25 PM by mtrmac |
@@ -25,11 +25,11 @@ _None_
 
 | PR | Repo | Status | My last response | Last response |
 |---|---|---|---|---|
-| [fix(config): validate --port values and stop splitting them at commas](https://github.com/podman-container-tools/buildah/pull/7286) by boaz2026 | `buildah#7286` | Commented | Dec 14, 2026 1:06 PM | Dec 14, 2026 4:46 PM by boaz2026 |
-| [Add podman image create event](https://github.com/podman-container-tools/podman/pull/30459) by ashley-cui | `podman#30459` | Commented | Dec 9, 2026 2:18 PM | Dec 14, 2026 9:59 PM by ashley-cui |
+| [imagebuildah: Honour TMPDIR when tagging cached images](https://github.com/podman-container-tools/buildah/pull/7280) by tom--pollard | `buildah#7280` | Approved | Dec 15, 2026 2:07 PM | Dec 15, 2026 2:07 PM by ajoshua2004 |
+| [fix(config): validate --port values and stop splitting them at commas](https://github.com/podman-container-tools/buildah/pull/7286) by boaz2026 | `buildah#7286` | Approved | Dec 15, 2026 2:05 PM | Dec 15, 2026 2:05 PM by ajoshua2004 |
+| [kube down: avoid duplicate removal of declared PVCs](https://github.com/podman-container-tools/podman/pull/30490) by veronnicka | `podman#30490` | Changes Requested | Dec 11, 2026 11:23 AM | Dec 15, 2026 10:15 AM by Honny1 |
+| [Add podman image create event](https://github.com/podman-container-tools/podman/pull/30459) by ashley-cui | `podman#30459` | Commented | Dec 9, 2026 2:18 PM | Dec 15, 2026 7:30 AM by Honny1 |
 | [Fix .dockerignore wildcard negation directory descent](https://github.com/podman-container-tools/buildah/pull/6927) by Honny1 | `buildah#6927` | Approved | Nov 24, 2026 1:10 PM | Dec 14, 2026 8:49 AM by Honny1 |
-| [imagebuildah: Honour TMPDIR when tagging cached images](https://github.com/podman-container-tools/buildah/pull/7280) by tom--pollard | `buildah#7280` | Approved | Dec 11, 2026 12:07 AM | Dec 11, 2026 5:12 AM by tom--pollard |
-| [kube down: avoid duplicate removal of declared PVCs](https://github.com/podman-container-tools/podman/pull/30490) by veronnicka | `podman#30490` | Changes Requested | Dec 11, 2026 11:23 AM | Dec 14, 2026 5:12 AM by veronnicka |
 | [kube play: add support for replacing volumes](https://github.com/podman-container-tools/podman/pull/30468) by veronnicka | `podman#30468` | Approved | Dec 10, 2026 10:53 AM | Dec 11, 2026 7:23 AM by veronnicka |
 | [fix(copier): handle globs in special-character paths](https://github.com/podman-container-tools/buildah/pull/7270) by Garvity | `buildah#7270` | Approved | Dec 10, 2026 12:17 PM | Dec 10, 2026 12:17 PM by ajoshua2004 |
 | [Preserve healthchecks in OCI images](https://github.com/podman-container-tools/buildah/pull/7220) by relativehysteria | `buildah#7220` | Approved | Dec 4, 2026 1:22 PM | Dec 10, 2026 9:37 AM by relativehysteria |

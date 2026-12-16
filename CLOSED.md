@@ -1,9 +1,9 @@
 # GitHub tracker for ajoshua2004: closed
-![Merged](https://img.shields.io/badge/Merged-34-purple) ![Reviewed](https://img.shields.io/badge/Reviewed-67-orange) ![Closed issues](https://img.shields.io/badge/Closed_issues-12-blue)
+![Merged](https://img.shields.io/badge/Merged-34-purple) ![Reviewed](https://img.shields.io/badge/Reviewed-68-orange) ![Closed issues](https://img.shields.io/badge/Closed_issues-12-blue)
 
 <br/>
 
-PRs and issues I've opened or reviewed across `podman-container-tools`, `containers`. Updated hourly on weekdays by GitHub Actions. Last updated **Dec 15, 2026 5:07 AM** (Eastern).
+PRs and issues I've opened or reviewed across `podman-container-tools`, `containers`. Updated hourly on weekdays by GitHub Actions. Last updated **Dec 16, 2026 12:58 AM** (Eastern).
 
 [← Open](README.md) · **Closed**
 
@@ -25,6 +25,7 @@ PRs and issues I've opened or reviewed across `podman-container-tools`, `contain
 | Reviewing Pull Request | [compat: support /system/df verbose and API v1.52 legacy fields](https://github.com/podman-container-tools/podman/pull/30451) by MuhammadAashirAslam | `podman#30451` | Merged | Dec 9, 2026 3:21 PM | Dec 10, 2026 1:13 PM by Luap99 |
 | Reviewing Pull Request | [commit: keep setuid, setgid and sticky bits on pulled-up directories](https://github.com/podman-container-tools/buildah/pull/7272) by EddyPronk | `buildah#7272` | Merged | Dec 8, 2026 11:05 AM | Dec 9, 2026 5:20 AM by Honny1 |
 | Reviewing Pull Request | [bind: remove (not needed and broken) UnmountMountpoints](https://github.com/podman-container-tools/buildah/pull/7271) by kolyshkin | `buildah#7271` | Merged | Dec 7, 2026 2:16 PM | Dec 7, 2026 2:16 PM by ajoshua2004 |
+| Reviewing Pull Request | [containers: support pruning external storage containers](https://github.com/podman-container-tools/podman/pull/30032) by sairex53 | `podman#30032` | Closed | Dec 4, 2026 1:56 PM | Dec 15, 2026 11:33 AM by Honny1 |
 | Reviewing Pull Request | [bind: fix the "is mounted" check in UnmountMountpoints](https://github.com/podman-container-tools/buildah/pull/7267) by kolyshkin | `buildah#7267` | Closed | Dec 4, 2026 1:08 PM | Dec 5, 2026 4:10 AM by kolyshkin |
 | Reviewing Pull Request | [image trust show: add --format option](https://github.com/podman-container-tools/podman/pull/30400) by i-OmSharma | `podman#30400` | Merged | Dec 4, 2026 10:58 AM | Dec 7, 2026 5:43 AM by Honny1 |
 | Reviewing Pull Request | [Add a minimal stdio-based method for running grpc](https://github.com/podman-container-tools/buildah/pull/7253) by nalind | `buildah#7253` | Merged | Dec 3, 2026 11:19 AM | Dec 3, 2026 11:19 AM by ajoshua2004 |

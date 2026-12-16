@@ -1,0 +1,31 @@
+{
+    "type": "pull_request",
+    "organization": "podman-container-tools",
+    "repository": "podman",
+    "number": 30032,
+    "title": "containers: support pruning external storage containers",
+    "url": "https://github.com/podman-container-tools/podman/pull/30032",
+    "author": "sairex53",
+    "labels": [
+        "volunteers-wanted",
+        "kind/api-change",
+        "takeover-welcome"
+    ],
+    "created_at": "2026-10-24T06:39:15Z",
+    "updated_at": "2026-12-15T16:33:52Z",
+    "closed_at": "2026-12-15T16:33:52Z",
+    "state": "closed",
+    "draft": false,
+    "roles": [
+        "commenter"
+    ],
+    "my_latest_review": null,
+    "my_last_response": "2026-12-04T18:56:01Z",
+    "last_response": {
+        "at": "2026-12-15T16:33:52Z",
+        "by": "Honny1"
+    },
+    "reviews": {},
+    "requested_reviewers": [],
+    "merged_at": null
+}
