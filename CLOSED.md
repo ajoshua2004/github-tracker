@@ -1,15 +1,15 @@
 # GitHub tracker for ajoshua2004: closed
-![Merged](https://img.shields.io/badge/Merged-35-purple) ![Reviewed](https://img.shields.io/badge/Reviewed-72-orange) ![Closed issues](https://img.shields.io/badge/Closed_issues-12-blue)
+![Merged](https://img.shields.io/badge/Merged-35-purple) ![Reviewed](https://img.shields.io/badge/Reviewed-73-orange) ![Closed issues](https://img.shields.io/badge/Closed_issues-12-blue)
 
 <br/>
 
-PRs and issues I've opened or reviewed across `podman-container-tools`, `containers`. Updated hourly on weekdays by GitHub Actions. Last updated **Dec 16, 2026 8:48 PM** (Eastern).
+PRs and issues I've opened or reviewed across `podman-container-tools`, `containers`. Updated hourly on weekdays by GitHub Actions. Last updated **Dec 17, 2026 12:56 PM** (Eastern).
 
 [← Open](README.md) · **Closed**
 
 ## December 2026
 
-### Dec 10 – Dec 16 (this week)
+### Dec 10 – Dec 16
 
 | Type | Title | Repo | Status | My last response | Last response |
 |---|---|---|---|---|---|
@@ -18,6 +18,7 @@ PRs and issues I've opened or reviewed across `podman-container-tools`, `contain
 | Reviewing Pull Request | [rpm: exclude vendored metadata from the test package](https://github.com/podman-container-tools/buildah/pull/7288) by veronnicka | `buildah#7288` | Merged | Dec 16, 2026 10:01 AM | Dec 16, 2026 10:01 AM by ajoshua2004 |
 | Reviewing Pull Request | [Refactor: moving logic from internal to pkg/buildoutput](https://github.com/podman-container-tools/buildah/pull/7217) by hihry | `buildah#7217` | Merged | Dec 16, 2026 9:31 AM | Dec 16, 2026 9:31 AM by ajoshua2004 |
 | Reviewing Pull Request | [imagebuildah: Honour TMPDIR when tagging cached images](https://github.com/podman-container-tools/buildah/pull/7280) by tom--pollard | `buildah#7280` | Merged | Dec 15, 2026 2:07 PM | Dec 16, 2026 7:02 AM by Honny1 |
+| Reviewing Pull Request | [kube down: avoid duplicate removal of declared PVCs](https://github.com/podman-container-tools/podman/pull/30490) by veronnicka | `podman#30490` | Merged | Dec 11, 2026 11:23 AM | Dec 17, 2026 10:54 AM by danishprakash |
 | Reviewing Pull Request | [podman system connection list: fix --quiet flag description](https://github.com/podman-container-tools/podman/pull/30478) by ROKUMATE | `podman#30478` | Merged | Dec 10, 2026 11:12 AM | Dec 10, 2026 4:34 PM by mheon |
 | Reviewing Pull Request | [Support custom runtime selection for remote container creation](https://github.com/podman-container-tools/podman/pull/30446) by awphi | `podman#30446` | Merged | Dec 10, 2026 11:08 AM | Dec 10, 2026 11:28 AM by mheon |
 | Reviewing Pull Request | [Fix including of modified files on checkpoint](https://github.com/podman-container-tools/podman/pull/30470) by simonbrauner | `podman#30470` | Merged | Dec 10, 2026 10:58 AM | Dec 10, 2026 1:31 PM by mheon |
