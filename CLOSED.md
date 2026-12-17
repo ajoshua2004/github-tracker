@@ -1,9 +1,9 @@
 # GitHub tracker for ajoshua2004: closed
-![Merged](https://img.shields.io/badge/Merged-35-purple) ![Reviewed](https://img.shields.io/badge/Reviewed-71-orange) ![Closed issues](https://img.shields.io/badge/Closed_issues-12-blue)
+![Merged](https://img.shields.io/badge/Merged-35-purple) ![Reviewed](https://img.shields.io/badge/Reviewed-72-orange) ![Closed issues](https://img.shields.io/badge/Closed_issues-12-blue)
 
 <br/>
 
-PRs and issues I've opened or reviewed across `podman-container-tools`, `containers`. Updated hourly on weekdays by GitHub Actions. Last updated **Dec 16, 2026 4:07 PM** (Eastern).
+PRs and issues I've opened or reviewed across `podman-container-tools`, `containers`. Updated hourly on weekdays by GitHub Actions. Last updated **Dec 16, 2026 8:48 PM** (Eastern).
 
 [← Open](README.md) · **Closed**
 
@@ -14,6 +14,7 @@ PRs and issues I've opened or reviewed across `podman-container-tools`, `contain
 | Type | Title | Repo | Status | My last response | Last response |
 |---|---|---|---|---|---|
 | My Pull Request | [images prune: add space limit flags](https://github.com/podman-container-tools/podman/pull/30458) | `podman#30458` | Merged | Dec 16, 2026 10:08 AM | Dec 16, 2026 10:35 AM by Honny1 |
+| Reviewing Pull Request | [machine: keep the default connection when removing another machine](https://github.com/podman-container-tools/podman/pull/30535) by ROKUMATE | `podman#30535` | Merged | Dec 16, 2026 2:38 PM | Dec 16, 2026 4:36 PM by mheon |
 | Reviewing Pull Request | [rpm: exclude vendored metadata from the test package](https://github.com/podman-container-tools/buildah/pull/7288) by veronnicka | `buildah#7288` | Merged | Dec 16, 2026 10:01 AM | Dec 16, 2026 10:01 AM by ajoshua2004 |
 | Reviewing Pull Request | [Refactor: moving logic from internal to pkg/buildoutput](https://github.com/podman-container-tools/buildah/pull/7217) by hihry | `buildah#7217` | Merged | Dec 16, 2026 9:31 AM | Dec 16, 2026 9:31 AM by ajoshua2004 |
 | Reviewing Pull Request | [imagebuildah: Honour TMPDIR when tagging cached images](https://github.com/podman-container-tools/buildah/pull/7280) by tom--pollard | `buildah#7280` | Merged | Dec 15, 2026 2:07 PM | Dec 16, 2026 7:02 AM by Honny1 |

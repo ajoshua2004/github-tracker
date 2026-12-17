@@ -6,9 +6,11 @@
     "title": "Implement the Docker-compatible --keep-git-dir in ADD",
     "url": "https://github.com/podman-container-tools/buildah/pull/7062",
     "author": "simonbrauner",
-    "labels": [],
+    "labels": [
+        "locked - please file new issue/PR"
+    ],
     "created_at": "2026-08-25T11:13:39Z",
-    "updated_at": "2026-09-17T15:26:34Z",
+    "updated_at": "2026-12-17T01:22:58Z",
     "closed_at": "2026-09-17T15:26:34Z",
     "state": "merged",
     "draft": false,
