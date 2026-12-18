@@ -1,9 +1,9 @@
 # GitHub tracker for ajoshua2004
-![My PRs](https://img.shields.io/badge/My_PRs-4-brightgreen) ![Drafts](https://img.shields.io/badge/Drafts-0-lightgrey) ![Reviewing](https://img.shields.io/badge/Reviewing-15-orange) ![Open issues](https://img.shields.io/badge/Open_issues-1-blue)
+![My PRs](https://img.shields.io/badge/My_PRs-4-brightgreen) ![Drafts](https://img.shields.io/badge/Drafts-0-lightgrey) ![Reviewing](https://img.shields.io/badge/Reviewing-16-orange) ![Open issues](https://img.shields.io/badge/Open_issues-1-blue)
 
 <br/>
 
-PRs and issues I've opened or reviewed across `podman-container-tools`, `containers`. Updated hourly on weekdays by GitHub Actions. Last updated **Dec 17, 2026 8:30 PM** (Eastern).
+PRs and issues I've opened or reviewed across `podman-container-tools`, `containers`. Updated hourly on weekdays by GitHub Actions. Last updated **Dec 18, 2026 12:44 PM** (Eastern).
 
 **Open** · [Closed →](CLOSED.md)
 
@@ -20,16 +20,17 @@ PRs and issues I've opened or reviewed across `podman-container-tools`, `contain
 
 _None_
 
-## Reviewing Pull Request (15)
+## Reviewing Pull Request (16)
 
 | PR | Repo | Status | My last response | Last response |
 |---|---|---|---|---|
-| [fix(copier): handle globs in special-character paths](https://github.com/podman-container-tools/buildah/pull/7270) by Garvity | `buildah#7270` | Approved | Dec 10, 2026 12:17 PM | Dec 17, 2026 10:32 AM by Honny1 |
+| [libpod: use startup healthcheck timeout for startup checks](https://github.com/podman-container-tools/podman/pull/30552) by park285 | `podman#30552` | Approved | Dec 18, 2026 12:32 PM | Dec 18, 2026 12:32 PM by ajoshua2004 |
+| [Preserve healthchecks in OCI images](https://github.com/podman-container-tools/buildah/pull/7220) by relativehysteria | `buildah#7220` | Approved | Dec 4, 2026 1:22 PM | Dec 18, 2026 11:55 AM by Honny1 |
+| [fix(copier): handle globs in special-character paths](https://github.com/podman-container-tools/buildah/pull/7270) by Garvity | `buildah#7270` | Approved | Dec 10, 2026 12:17 PM | Dec 18, 2026 6:49 AM by Honny1 |
+| [kube play: add support for replacing volumes](https://github.com/podman-container-tools/podman/pull/30468) by veronnicka | `podman#30468` | Approved | Dec 10, 2026 10:53 AM | Dec 18, 2026 4:48 AM by veronnicka |
 | [fix(config): validate --port values and stop splitting them at commas](https://github.com/podman-container-tools/buildah/pull/7286) by boaz2026 | `buildah#7286` | Approved | Dec 15, 2026 2:05 PM | Dec 17, 2026 10:27 AM by Honny1 |
-| [kube play: add support for replacing volumes](https://github.com/podman-container-tools/podman/pull/30468) by veronnicka | `podman#30468` | Approved | Dec 10, 2026 10:53 AM | Dec 17, 2026 5:38 AM by veronnicka |
 | [Fix .dockerignore wildcard negation directory descent](https://github.com/podman-container-tools/buildah/pull/6927) by Honny1 | `buildah#6927` | Approved | Nov 24, 2026 1:10 PM | Dec 16, 2026 7:39 AM by Honny1 |
 | [Add podman image create event](https://github.com/podman-container-tools/podman/pull/30459) by ashley-cui | `podman#30459` | Commented | Dec 9, 2026 2:18 PM | Dec 15, 2026 7:30 AM by Honny1 |
-| [Preserve healthchecks in OCI images](https://github.com/podman-container-tools/buildah/pull/7220) by relativehysteria | `buildah#7220` | Approved | Dec 4, 2026 1:22 PM | Dec 10, 2026 9:37 AM by relativehysteria |
 | [kube play: preserve PVC ownership on first mount](https://github.com/podman-container-tools/podman/pull/30420) by LUX-ETVERITAS | `podman#30420` | Changes Requested | Dec 3, 2026 11:35 AM | Dec 10, 2026 5:24 AM by LUX-ETVERITAS |
 | [copier: keep the second on an unspecified mtime](https://github.com/podman-container-tools/buildah/pull/7260) by kaygaaf | `buildah#7260` | Changes Requested | Nov 30, 2026 1:07 PM | Dec 9, 2026 7:00 PM by TomSweeneyRedHat |
 | [fix: allow broadcast and multicast traffic to reach container via por…](https://github.com/containers/netavark/pull/1494) by Rickydama3 | `netavark#1494` | Changes Requested | Oct 7, 2026 2:55 PM | Dec 7, 2026 8:52 AM by fpob |
