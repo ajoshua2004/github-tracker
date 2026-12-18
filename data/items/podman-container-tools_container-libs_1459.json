@@ -1,0 +1,32 @@
+{
+    "type": "pull_request",
+    "organization": "podman-container-tools",
+    "repository": "container-libs",
+    "number": 1459,
+    "title": "Add support for non-SHA-256 blobs on registries",
+    "url": "https://github.com/podman-container-tools/container-libs/pull/1459",
+    "author": "mtrmac",
+    "labels": [
+        "image"
+    ],
+    "created_at": "2026-12-16T22:23:27Z",
+    "updated_at": "2026-12-18T20:51:51Z",
+    "closed_at": null,
+    "state": "open",
+    "draft": false,
+    "roles": [
+        "reviewer"
+    ],
+    "my_latest_review": "COMMENTED",
+    "my_last_response": "2026-12-18T20:51:51Z",
+    "last_response": {
+        "at": "2026-12-18T20:51:51Z",
+        "by": "ajoshua2004"
+    },
+    "reviews": {
+        "Honny1": "COMMENTED",
+        "ajoshua2004": "COMMENTED"
+    },
+    "requested_reviewers": [],
+    "merged_at": null
+}

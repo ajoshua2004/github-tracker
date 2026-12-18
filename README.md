@@ -1,9 +1,9 @@
 # GitHub tracker for ajoshua2004
-![My PRs](https://img.shields.io/badge/My_PRs-4-brightgreen) ![Drafts](https://img.shields.io/badge/Drafts-0-lightgrey) ![Reviewing](https://img.shields.io/badge/Reviewing-16-orange) ![Open issues](https://img.shields.io/badge/Open_issues-1-blue)
+![My PRs](https://img.shields.io/badge/My_PRs-4-brightgreen) ![Drafts](https://img.shields.io/badge/Drafts-0-lightgrey) ![Reviewing](https://img.shields.io/badge/Reviewing-17-orange) ![Open issues](https://img.shields.io/badge/Open_issues-1-blue)
 
 <br/>
 
-PRs and issues I've opened or reviewed across `podman-container-tools`, `containers`. Updated hourly on weekdays by GitHub Actions. Last updated **Dec 18, 2026 12:44 PM** (Eastern).
+PRs and issues I've opened or reviewed across `podman-container-tools`, `containers`. Updated hourly on weekdays by GitHub Actions. Last updated **Dec 18, 2026 5:03 PM** (Eastern).
 
 **Open** · [Closed →](CLOSED.md)
 
@@ -20,10 +20,11 @@ PRs and issues I've opened or reviewed across `podman-container-tools`, `contain
 
 _None_
 
-## Reviewing Pull Request (16)
+## Reviewing Pull Request (17)
 
 | PR | Repo | Status | My last response | Last response |
 |---|---|---|---|---|
+| [Add support for non-SHA-256 blobs on registries](https://github.com/podman-container-tools/container-libs/pull/1459) by mtrmac | `container-libs#1459` | Commented | Dec 18, 2026 3:51 PM | Dec 18, 2026 3:51 PM by ajoshua2004 |
 | [libpod: use startup healthcheck timeout for startup checks](https://github.com/podman-container-tools/podman/pull/30552) by park285 | `podman#30552` | Approved | Dec 18, 2026 12:32 PM | Dec 18, 2026 12:32 PM by ajoshua2004 |
 | [Preserve healthchecks in OCI images](https://github.com/podman-container-tools/buildah/pull/7220) by relativehysteria | `buildah#7220` | Approved | Dec 4, 2026 1:22 PM | Dec 18, 2026 11:55 AM by Honny1 |
 | [fix(copier): handle globs in special-character paths](https://github.com/podman-container-tools/buildah/pull/7270) by Garvity | `buildah#7270` | Approved | Dec 10, 2026 12:17 PM | Dec 18, 2026 6:49 AM by Honny1 |
