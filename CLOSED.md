@@ -1,13 +1,19 @@
 # GitHub tracker for ajoshua2004: closed
-![Merged](https://img.shields.io/badge/Merged-35-purple) ![Reviewed](https://img.shields.io/badge/Reviewed-73-orange) ![Closed issues](https://img.shields.io/badge/Closed_issues-12-blue)
+![Merged](https://img.shields.io/badge/Merged-35-purple) ![Reviewed](https://img.shields.io/badge/Reviewed-74-orange) ![Closed issues](https://img.shields.io/badge/Closed_issues-12-blue)
 
 <br/>
 
-PRs and issues I've opened or reviewed across `podman-container-tools`, `containers`. Updated hourly on weekdays by GitHub Actions. Last updated **Dec 18, 2026 8:21 PM** (Eastern).
+PRs and issues I've opened or reviewed across `podman-container-tools`, `containers`. Updated hourly on weekdays by GitHub Actions. Last updated **Dec 21, 2026 4:06 PM** (Eastern).
 
 [← Open](README.md) · **Closed**
 
 ## December 2026
+
+### Dec 17 – Dec 23 (this week)
+
+| Type | Title | Repo | Status | My last response | Last response |
+|---|---|---|---|---|---|
+| Reviewing Pull Request | [libpod: use startup healthcheck timeout for startup checks](https://github.com/podman-container-tools/podman/pull/30552) by park285 | `podman#30552` | Merged | Dec 18, 2026 12:32 PM | Dec 18, 2026 12:32 PM by ajoshua2004 |
 
 ### Dec 10 – Dec 16
 
