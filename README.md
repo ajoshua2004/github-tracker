@@ -3,7 +3,7 @@
 
 <br/>
 
-PRs and issues I've opened or reviewed across `podman-container-tools`, `containers`. Updated hourly on weekdays by GitHub Actions. Last updated **Dec 22, 2026 7:31 PM** (Eastern).
+PRs and issues I've opened or reviewed across `podman-container-tools`, `containers`. Updated hourly on weekdays by GitHub Actions. Last updated **Dec 23, 2026 2:03 PM** (Eastern).
 
 **Open** · [Closed →](CLOSED.md)
 
@@ -24,7 +24,7 @@ _None_
 
 | PR | Repo | Status | My last response | Last response |
 |---|---|---|---|---|
-| [fix(config): validate --port values and stop splitting them at commas](https://github.com/podman-container-tools/buildah/pull/7286) by boaz2026 | `buildah#7286` | Approved | Dec 15, 2026 2:05 PM | Dec 22, 2026 5:52 PM by boaz2026 |
+| [fix(config): validate --port values and stop splitting them at commas](https://github.com/podman-container-tools/buildah/pull/7286) by boaz2026 | `buildah#7286` | Approved | Dec 15, 2026 2:05 PM | Dec 23, 2026 12:43 PM by boaz2026 |
 | [Add support for non-SHA-256 blobs on registries](https://github.com/podman-container-tools/container-libs/pull/1459) by mtrmac | `container-libs#1459` | Commented | Dec 18, 2026 3:51 PM | Dec 22, 2026 1:34 PM by alegrey91 |
 | [fix(copier): handle globs in special-character paths](https://github.com/podman-container-tools/buildah/pull/7270) by Garvity | `buildah#7270` | Approved | Dec 10, 2026 12:17 PM | Dec 22, 2026 9:15 AM by Honny1 |
 | [Preserve healthchecks in OCI images](https://github.com/podman-container-tools/buildah/pull/7220) by relativehysteria | `buildah#7220` | Approved | Dec 4, 2026 1:22 PM | Dec 21, 2026 7:31 AM by Honny1 |
