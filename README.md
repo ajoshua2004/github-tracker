@@ -3,7 +3,7 @@
 
 <br/>
 
-PRs and issues I've opened or reviewed across `podman-container-tools`, `containers`. Updated hourly on weekdays by GitHub Actions. Last updated **Dec 22, 2026 2:23 PM** (Eastern).
+PRs and issues I've opened or reviewed across `podman-container-tools`, `containers`. Updated hourly on weekdays by GitHub Actions. Last updated **Dec 22, 2026 7:31 PM** (Eastern).
 
 **Open** · [Closed →](CLOSED.md)
 
@@ -24,11 +24,11 @@ _None_
 
 | PR | Repo | Status | My last response | Last response |
 |---|---|---|---|---|
+| [fix(config): validate --port values and stop splitting them at commas](https://github.com/podman-container-tools/buildah/pull/7286) by boaz2026 | `buildah#7286` | Approved | Dec 15, 2026 2:05 PM | Dec 22, 2026 5:52 PM by boaz2026 |
 | [Add support for non-SHA-256 blobs on registries](https://github.com/podman-container-tools/container-libs/pull/1459) by mtrmac | `container-libs#1459` | Commented | Dec 18, 2026 3:51 PM | Dec 22, 2026 1:34 PM by alegrey91 |
 | [fix(copier): handle globs in special-character paths](https://github.com/podman-container-tools/buildah/pull/7270) by Garvity | `buildah#7270` | Approved | Dec 10, 2026 12:17 PM | Dec 22, 2026 9:15 AM by Honny1 |
 | [Preserve healthchecks in OCI images](https://github.com/podman-container-tools/buildah/pull/7220) by relativehysteria | `buildah#7220` | Approved | Dec 4, 2026 1:22 PM | Dec 21, 2026 7:31 AM by Honny1 |
 | [kube play: add support for replacing volumes](https://github.com/podman-container-tools/podman/pull/30468) by veronnicka | `podman#30468` | Approved | Dec 10, 2026 10:53 AM | Dec 18, 2026 4:48 AM by veronnicka |
-| [fix(config): validate --port values and stop splitting them at commas](https://github.com/podman-container-tools/buildah/pull/7286) by boaz2026 | `buildah#7286` | Approved | Dec 15, 2026 2:05 PM | Dec 17, 2026 10:27 AM by Honny1 |
 | [Fix .dockerignore wildcard negation directory descent](https://github.com/podman-container-tools/buildah/pull/6927) by Honny1 | `buildah#6927` | Approved | Nov 24, 2026 1:10 PM | Dec 16, 2026 7:39 AM by Honny1 |
 | [Add podman image create event](https://github.com/podman-container-tools/podman/pull/30459) by ashley-cui | `podman#30459` | Commented | Dec 9, 2026 2:18 PM | Dec 15, 2026 7:30 AM by Honny1 |
 | [kube play: preserve PVC ownership on first mount](https://github.com/podman-container-tools/podman/pull/30420) by LUX-ETVERITAS | `podman#30420` | Changes Requested | Dec 3, 2026 11:35 AM | Dec 10, 2026 5:24 AM by LUX-ETVERITAS |
