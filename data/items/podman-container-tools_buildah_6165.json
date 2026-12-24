@@ -8,10 +8,11 @@
     "author": "MarekPikula",
     "labels": [
         "kind/bug",
-        "stale-issue"
+        "stale-issue",
+        "locked - please file new issue/PR"
     ],
     "created_at": "2025-05-10T16:47:32Z",
-    "updated_at": "2026-09-25T00:18:49Z",
+    "updated_at": "2026-12-24T01:24:02Z",
     "closed_at": "2026-09-25T00:18:49Z",
     "state": "closed",
     "state_reason": "completed",

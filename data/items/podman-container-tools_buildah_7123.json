@@ -6,9 +6,11 @@
     "title": "packit: koji job target taken from rawhide config",
     "url": "https://github.com/podman-container-tools/buildah/pull/7123",
     "author": "lsm5",
-    "labels": [],
+    "labels": [
+        "locked - please file new issue/PR"
+    ],
     "created_at": "2026-09-18T14:24:08Z",
-    "updated_at": "2026-09-24T09:02:29Z",
+    "updated_at": "2026-12-24T01:24:09Z",
     "closed_at": "2026-09-24T09:02:29Z",
     "state": "merged",
     "draft": false,
