@@ -3,7 +3,7 @@
 
 <br/>
 
-PRs and issues I've opened or reviewed across `podman-container-tools`, `containers`. Updated hourly on weekdays by GitHub Actions. Last updated **Dec 24, 2026 6:29 PM** (Eastern).
+PRs and issues I've opened or reviewed across `podman-container-tools`, `containers`. Updated hourly on weekdays by GitHub Actions. Last updated **Dec 25, 2026 1:45 PM** (Eastern).
 
 **Open** · [Closed →](CLOSED.md)
 
@@ -24,6 +24,7 @@ _None_
 
 | PR | Repo | Status | My last response | Last response |
 |---|---|---|---|---|
+| [build: validate that --rm and --force-rm require --layers or --no-cache](https://github.com/podman-container-tools/podman/pull/30234) by tosin2013 | `podman#30234` | Commented | Nov 12, 2026 12:58 PM | Dec 25, 2026 8:54 AM by AmazingDude |
 | [fix(config): validate --port values and stop splitting them at commas](https://github.com/podman-container-tools/buildah/pull/7286) by boaz2026 | `buildah#7286` | Approved | Dec 15, 2026 2:05 PM | Dec 23, 2026 12:43 PM by boaz2026 |
 | [Add support for non-SHA-256 blobs on registries](https://github.com/podman-container-tools/container-libs/pull/1459) by mtrmac | `container-libs#1459` | Commented | Dec 18, 2026 3:51 PM | Dec 22, 2026 1:34 PM by alegrey91 |
 | [fix(copier): handle globs in special-character paths](https://github.com/podman-container-tools/buildah/pull/7270) by Garvity | `buildah#7270` | Approved | Dec 10, 2026 12:17 PM | Dec 22, 2026 9:15 AM by Honny1 |
@@ -35,7 +36,6 @@ _None_
 | [copier: keep the second on an unspecified mtime](https://github.com/podman-container-tools/buildah/pull/7260) by kaygaaf | `buildah#7260` | Changes Requested | Nov 30, 2026 1:07 PM | Dec 9, 2026 7:00 PM by TomSweeneyRedHat |
 | [fix: allow broadcast and multicast traffic to reach container via por…](https://github.com/containers/netavark/pull/1494) by Rickydama3 | `netavark#1494` | Changes Requested | Oct 7, 2026 2:55 PM | Dec 7, 2026 8:52 AM by fpob |
 | [Compat API v1.50: DELETE /images platforms support, Fixes: #30163](https://github.com/podman-container-tools/podman/pull/30241) by jain-aadi | `podman#30241` | Changes Requested | Nov 12, 2026 12:34 PM | Dec 6, 2026 6:39 AM by jain-aadi |
-| [build: validate that --rm and --force-rm require --layers or --no-cache](https://github.com/podman-container-tools/podman/pull/30234) by tosin2013 | `podman#30234` | Commented | Nov 12, 2026 12:58 PM | Nov 30, 2026 8:10 AM by Honny1 |
 | [imagebuildah: make context overlay best-effort](https://github.com/podman-container-tools/buildah/pull/7180) by sairex53 | `buildah#7180` | Changes Requested | Oct 26, 2026 1:29 PM | Oct 29, 2026 5:42 AM by Honny1 |
 | [imagebuildah: resolve ARG before additional context lookup](https://github.com/podman-container-tools/buildah/pull/7181) by sairex53 | `buildah#7181` | Changes Requested | Oct 26, 2026 10:25 AM | Oct 29, 2026 5:41 AM by Honny1 |
 | [imagebuildah: persist WORKDIR directories](https://github.com/podman-container-tools/buildah/pull/7179) by sairex53 | `buildah#7179` | Approved | Oct 26, 2026 9:47 AM | Nov 26, 2026 7:18 AM by Honny1 |
