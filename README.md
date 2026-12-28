@@ -3,7 +3,7 @@
 
 <br/>
 
-PRs and issues I've opened or reviewed across `podman-container-tools`, `containers`. Updated hourly on weekdays by GitHub Actions. Last updated **Dec 25, 2026 6:27 PM** (Eastern).
+PRs and issues I've opened or reviewed across `podman-container-tools`, `containers`. Updated hourly on weekdays by GitHub Actions. Last updated **Dec 28, 2026 5:33 PM** (Eastern).
 
 **Open** · [Closed →](CLOSED.md)
 
@@ -24,10 +24,11 @@ _None_
 
 | PR | Repo | Status | My last response | Last response |
 |---|---|---|---|---|
+| [fix(copier): handle globs in special-character paths](https://github.com/podman-container-tools/buildah/pull/7270) by Garvity | `buildah#7270` | Approved | Dec 10, 2026 12:17 PM | Dec 22, 2026 9:15 AM by Honny1 |
+| [imagebuildah: persist WORKDIR directories](https://github.com/podman-container-tools/buildah/pull/7179) by sairex53 | `buildah#7179` | Approved | Oct 26, 2026 9:47 AM | Nov 26, 2026 7:18 AM by Honny1 |
 | [build: validate that --rm and --force-rm require --layers or --no-cache](https://github.com/podman-container-tools/podman/pull/30234) by tosin2013 | `podman#30234` | Commented | Nov 12, 2026 12:58 PM | Dec 25, 2026 8:54 AM by AmazingDude |
 | [fix(config): validate --port values and stop splitting them at commas](https://github.com/podman-container-tools/buildah/pull/7286) by boaz2026 | `buildah#7286` | Approved | Dec 15, 2026 2:05 PM | Dec 23, 2026 12:43 PM by boaz2026 |
 | [Add support for non-SHA-256 blobs on registries](https://github.com/podman-container-tools/container-libs/pull/1459) by mtrmac | `container-libs#1459` | Commented | Dec 18, 2026 3:51 PM | Dec 22, 2026 1:34 PM by alegrey91 |
-| [fix(copier): handle globs in special-character paths](https://github.com/podman-container-tools/buildah/pull/7270) by Garvity | `buildah#7270` | Approved | Dec 10, 2026 12:17 PM | Dec 22, 2026 9:15 AM by Honny1 |
 | [Preserve healthchecks in OCI images](https://github.com/podman-container-tools/buildah/pull/7220) by relativehysteria | `buildah#7220` | Approved | Dec 4, 2026 1:22 PM | Dec 21, 2026 7:31 AM by Honny1 |
 | [kube play: add support for replacing volumes](https://github.com/podman-container-tools/podman/pull/30468) by veronnicka | `podman#30468` | Approved | Dec 10, 2026 10:53 AM | Dec 18, 2026 4:48 AM by veronnicka |
 | [Fix .dockerignore wildcard negation directory descent](https://github.com/podman-container-tools/buildah/pull/6927) by Honny1 | `buildah#6927` | Approved | Nov 24, 2026 1:10 PM | Dec 16, 2026 7:39 AM by Honny1 |
@@ -38,7 +39,6 @@ _None_
 | [Compat API v1.50: DELETE /images platforms support, Fixes: #30163](https://github.com/podman-container-tools/podman/pull/30241) by jain-aadi | `podman#30241` | Changes Requested | Nov 12, 2026 12:34 PM | Dec 6, 2026 6:39 AM by jain-aadi |
 | [imagebuildah: make context overlay best-effort](https://github.com/podman-container-tools/buildah/pull/7180) by sairex53 | `buildah#7180` | Changes Requested | Oct 26, 2026 1:29 PM | Oct 29, 2026 5:42 AM by Honny1 |
 | [imagebuildah: resolve ARG before additional context lookup](https://github.com/podman-container-tools/buildah/pull/7181) by sairex53 | `buildah#7181` | Changes Requested | Oct 26, 2026 10:25 AM | Oct 29, 2026 5:41 AM by Honny1 |
-| [imagebuildah: persist WORKDIR directories](https://github.com/podman-container-tools/buildah/pull/7179) by sairex53 | `buildah#7179` | Approved | Oct 26, 2026 9:47 AM | Nov 26, 2026 7:18 AM by Honny1 |
 | [Docs/clarify windows config paths](https://github.com/podman-container-tools/container-libs/pull/1041) by sahithicinchalapu | `container-libs#1041` | Commented | Sep 17, 2026 3:42 PM | Nov 3, 2026 8:33 AM by Honny1 |
 
 ## Issue (1)
